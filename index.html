@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Официальная документация мода Cortex для Minecraft NeoForge 1.21.1.">
+  <title>Cortex — Документация</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+  <div class="read-line" aria-hidden="true"></div>
+  <div class="notice" role="status" aria-atomic="true"></div>
+  <button class="up" type="button" aria-label="Наверх" data-i18n-aria="toTop" title="Наверх" data-i18n-title="toTop" inert>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg>
+  </button>
+  <div class="background-effects" aria-hidden="true">
+    <span class="glow glow-one"></span>
+    <span class="glow glow-two"></span>
+    <span class="glow glow-three"></span>
+    <span class="noise"></span>
+  </div>
+
+  <main class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Cortex — в начало" data-i18n-aria="ariaHome">
+        <span class="brand-mark" aria-hidden="true"><span>C</span><i></i></span>
+        <span class="brand-copy">
+          <span class="brand-name">Cortex</span>
+          <span class="brand-subtitle" data-i18n="brandSubtitle">ИИ-помощник для Minecraft</span>
+        </span>
+      </a>
+      <div class="header-badges">
+        <span class="status-pill"><span class="status-dot"></span><span data-i18n="docsLabel">Документация</span></span>
+        <span class="version-pill">NeoForge 1.21.1</span>
+      </div>
+    </header>
+
+    <nav class="tabbar" role="tablist" aria-label="Основная навигация" data-i18n-aria="ariaNav">
+      <span class="tab-indicator" aria-hidden="true"></span>
+      <button class="tab-button active" type="button" role="tab" id="tab-api" data-tab="api" aria-controls="panel-api" aria-selected="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Z"/><path d="m19.4 13.5 1.1.9-1.6 2.8-1.4-.5a7.9 7.9 0 0 1-1.5.9l-.2 1.5h-3.3l-.2-1.5a7.9 7.9 0 0 1-1.5-.9l-1.4.5-1.6-2.8 1.1-.9a8 8 0 0 1 0-1.8l-1.1-.9 1.6-2.8 1.4.5a7.9 7.9 0 0 1 1.5-.9l.2-1.5h3.3l.2 1.5a7.9 7.9 0 0 1 1.5.9l1.4-.5 1.6 2.8-1.1.9a8 8 0 0 1 0 1.8Z"/></svg>
+        <span data-i18n="tabApi">API и Запуск</span>
+      </button>
+      <button class="tab-button" type="button" role="tab" id="tab-guide" data-tab="guide" aria-controls="panel-guide" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.2A2.2 2.2 0 0 1 6.7 3H20v16H6.7a2.2 2.2 0 0 0-2.2 2.2V5.2Z"/><path d="M4.5 5.2v16M8 7h8M8 10.5h8M8 14h5"/></svg>
+        <span data-i18n="tabGuide">Гайд</span>
+      </button>
+    </nav>
+
+    <div class="panels-wrap">
+      <!-- TAB 1: API AND SETUP -->
+      <section role="tabpanel" tabindex="0" class="tab-panel active" id="panel-api" data-panel="api" aria-labelledby="tab-api-heading">
+        <div class="page-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="apiEyebrow">НАЧАЛО РАБОТЫ</span></p>
+          <h1 id="tab-api-heading" data-i18n="apiTitle">Подключи интеллект<br><span class="text-gradient">к своему миру</span></h1>
+          <p class="lead" data-i18n="apiLead">Для работы Cortex нужен API-ключ нейросети. Поле принимает ключ любого поддерживаемого нейросетевого сервиса: ключ создаётся у провайдера и вводится в игре. Сам мод не содержит встроенного ключа.</p>
+          <a class="action-link" href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer"><span data-i18n="downloadMod">Скачать мод на GitHub</span><span aria-hidden="true">↗</span></a>
+        </div>
+
+        <section class="provider-section" aria-labelledby="provider-heading">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow" data-i18n="providersEyebrow">ПРОВАЙДЕРЫ</p>
+              <h2 id="provider-heading" data-i18n="providersTitle">Где получить API-ключ</h2>
+            </div>
+            <span class="tiny-note" data-i18n="freeNote">Бесплатные варианты</span>
+          </div>
+
+          <div class="provider-grid">
+            <article class="glass-card provider-card">
+              <div class="provider-topline">
+                <span class="provider-logo groq-logo">G</span>
+                <span class="external-mark" aria-hidden="true">↗</span>
+              </div>
+              <h3>GroqCloud</h3>
+              <p data-i18n="groqDescription">Создай аккаунт и выпусти API-ключ в панели управления GroqCloud.</p>
+              <a class="action-link" href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="getKey">Получить ключ</span><span aria-hidden="true">↗</span>
+              </a>
+              <span class="provider-url">console.groq.com/keys</span>
+            </article>
+
+            <article class="glass-card provider-card">
+              <div class="provider-topline">
+                <span class="provider-logo google-logo">✦</span>
+                <span class="external-mark" aria-hidden="true">↗</span>
+              </div>
+              <h3>Google AI Studio</h3>
+              <p data-i18n="googleDescription">Создай API-ключ в Google AI Studio и используй доступную для него модель.</p>
+              <a class="action-link" href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="getKey">Получить ключ</span><span aria-hidden="true">↗</span>
+              </a>
+              <span class="provider-url">aistudio.google.com/app/apikey</span>
+            </article>
+          </div>
+          <p class="subtle-caption" data-i18n="providerNote">Доступность моделей и ограничения зависят от выбранного сервиса и API-ключа.</p>
+        </section>
+
+        <section class="setup-section" aria-labelledby="setup-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="setupEyebrow">БЫСТРЫЙ СТАРТ</p>
+              <h2 id="setup-heading" data-i18n="setupTitle">Первый запуск</h2>
+            </div>
+            <span class="section-index">01 — 03</span>
+          </div>
+
+          <div class="steps-list">
+            <article class="step-card glass-card">
+              <div class="step-number">01</div>
+              <div class="step-body">
+                <h3 data-i18n="installTitle">Установи мод</h3>
+                <p data-i18n="installText">Установи NeoForge для Minecraft 1.21.1, затем помести файл Cortex в папку <code>mods</code> своего игрового профиля.</p>
+                <div class="path-chip"><span class="path-dot"></span><code>.minecraft/mods</code></div>
+              </div>
+            </article>
+
+            <article class="step-card glass-card">
+              <div class="step-number">02</div>
+              <div class="step-body">
+                <h3 data-i18n="welcomeTitle">Заполни окно Welcome</h3>
+                <p data-i18n="welcomeText">При первом запуске откроется приветственное окно Cortex. Вставь API-ключ и выбери модель из списка, если сервис предоставляет доступный список моделей.</p>
+                <div class="step-hint"><span class="hint-icon">i</span><span data-i18n="welcomeHint">Ключ вводится самим игроком. Он не должен отображаться в чате или логах. Не публикуй его.</span></div>
+              </div>
+            </article>
+
+            <article class="step-card glass-card">
+              <div class="step-number">03</div>
+              <div class="step-body">
+                <h3 data-i18n="settingsTitle">Открой настройки Cortex</h3>
+                <p data-i18n="settingsText">Нажми на шестерёнку в главном меню Minecraft рядом с кнопкой «Одиночная игра». Там можно заменить API-ключ и модель, изменить ник помощника (по умолчанию <strong>Cortex</strong>, стандартный скин — Стив) и загрузить PNG-скин.</p>
+                <div class="settings-tags"><span data-i18n="tagApi">API-ключ</span><span data-i18n="tagModel">Модель</span><span data-i18n="tagNick">Ник</span><span data-i18n="tagSkin">PNG-скин</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="notice-card glass-card">
+          <div class="notice-icon" aria-hidden="true">◷</div>
+          <div>
+            <h3 data-i18n="usageTitle">Контроль расхода API</h3>
+            <p data-i18n="usageText">При расходе 50% и выше Cortex предупредит об этом в чате и предложит перейти на более лёгкую модель, если она доступна. Для подтверждения напиши <code>Y</code>, для отказа — <code>N</code>. При 100% лимита появляется ошибка 106.</p>
+          </div>
+        </aside>
+
+        <section class="about-card glass-card" id="about-api">
+          <div class="about-heading">
+            <span class="about-symbol">C</span>
+            <div>
+              <p class="eyebrow" data-i18n="aboutEyebrow">О ПРОЕКТЕ</p>
+              <h2>Cortex</h2>
+            </div>
+          </div>
+          <p class="about-copy" data-i18n="aboutText">Cortex — ИИ-помощник для Minecraft на NeoForge 1.21.1. Он принимает письменные команды через чат, помогает строить, добывать ресурсы, крафтить предметы, работать с чертежами Create и взаимодействовать с аддонами. В моде есть два помощника: ресурсозависимый Cortex AI для выживания и Cortex Almighty для творческого режима.</p>
+          <div class="feature-chips">
+            <span data-i18n="featureChat">Команды через чат</span><span data-i18n="featureBuild">Строительство</span><span data-i18n="featureCreate">Create и аддоны</span><span data-i18n="featureLan">Локальная сеть</span>
+          </div>
+          <div class="footer-links">
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">GroqCloud API Keys <span>↗</span></a>
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio API Keys <span>↗</span></a>
+            <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod <span>↗</span></a>
+            <a href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">Скачать мод на GitHub <span>↗</span></a>
+            <a href="https://dalink.to/toxicworn" target="_blank" rel="noopener noreferrer" data-i18n="supportLink">Поддержать разработчика <span>↗</span></a>
+            <a href="mailto:dev.skyshield@gmail.com?subject=Cortex%20mod%3A%20suggestion%20or%20issue&body=Hello%2C%20Cortex%20mod%20developer%2C%0D%0A%0D%0AI%20have%20a%20suggestion%20/%20issue%3A%0D%0A%0D%0A" data-i18n="issueLink">Сообщить о проблеме / предложить идею <span>↗</span></a>
+          </div>
+        </section>
+      </section>
+
+      <!-- TAB 2: GUIDE -->
+      <section role="tabpanel" tabindex="0" class="tab-panel" id="panel-guide" data-panel="guide" aria-labelledby="tab-guide-heading" hidden>
+        <div class="page-intro guide-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="guideEyebrow">РУКОВОДСТВО ПОЛЬЗОВАТЕЛЯ</span></p>
+          <h1 id="tab-guide-heading" data-i18n="guideTitle">Всё о возможностях<br><span class="text-gradient">Cortex</span></h1>
+          <p class="lead" data-i18n="guideLead">От первого появления помощника до сложных механизмов Create. Выбери нужную главу в оглавлении или пролистай руководство целиком.</p>
+        </div>
+
+        <search class="finder" aria-labelledby="finder-title">
+          <label for="query" id="finder-title" class="sr" data-i18n="findTitle">Поиск по руководству</label>
+          <div class="query-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+            <input id="query" type="search" placeholder="Команда, тема или код ошибки" data-i18n-placeholder="findHint" autocomplete="off" spellcheck="false" aria-controls="toc-groups" enterkeyhint="search">
+            <button type="button" id="clear" hidden aria-label="Очистить поиск" data-i18n-aria="clearQuery">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </div>
+          <div class="matches" role="status" aria-atomic="true"></div>
+        </search>
+        <nav class="toc-card glass-card" aria-labelledby="toc-heading">
+          <div class="toc-title-row">
+            <div>
+              <p class="eyebrow" data-i18n="tocEyebrow">БЫСТРАЯ НАВИГАЦИЯ</p>
+              <h2 id="toc-heading" data-i18n="tocTitle">Содержание</h2>
+            </div>
+            <span class="toc-icon" aria-hidden="true">☷</span>
+          </div>
+          <div class="toc-grid" id="toc-groups"></div>
+        </nav>
+
+        <!-- CHAPTER 1 -->
+        <article class="chapter" id="chapter-1" data-chapter="1">
+          <header class="chapter-header">
+            <span class="chapter-number">01</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-1" data-i18n="chapter1Title">Виды помощников и предметы</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-1-1">
+            <h3 class="subsection-title"><span class="sub-number">1.1</span><span data-i18n="s11Title">Два вида помощников</span></h3>
+            <div class="assistant-grid">
+              <article class="assistant-card glass-card">
+                <div class="assistant-icon ai-icon">C<span>✦</span></div>
+                <div class="assistant-label" data-i18n="survivalBadge">ВЫЖИВАНИЕ И ТВОРЧЕСКИЙ РЕЖИМ</div>
+                <h4>Cortex AI</h4>
+                <p data-i18n="survivalText">Обычный помощник. Доступен в выживании и творческом режиме, создаётся по рецепту. Ему нужны материалы: он сообщает в чат, что и в каком количестве требуется, и может брать ресурсы из сундука через Controller.</p>
+                <ul class="feature-list">
+                  <li data-i18n="survivalFeature1">Может умереть; инвентарь при смерти не сохраняется.</li>
+                  <li data-i18n="survivalFeature2">Возрождается на привязанной Spawn plate.</li>
+                  <li data-i18n="survivalFeature3">На него можно использовать зелья.</li>
+                  <li data-i18n="survivalFeature4">Для атаки ему нужен меч или топор в инвентаре.</li>
+                </ul>
+              </article>
+              <article class="assistant-card glass-card almighty-card">
+                <div class="assistant-icon almighty-icon">✧</div>
+                <div class="assistant-label" data-i18n="creativeBadge">ТОЛЬКО ТВОРЧЕСКИЙ РЕЖИМ</div>
+                <h4>Cortex Almighty</h4>
+                <p data-i18n="almightyText">Творческая версия помощника. Берёт нужные блоки и предметы из пустоты, не требует материалов и неуязвима. По просьбе хозяина может держать в руке любой предмет.</p>
+                <ul class="feature-list">
+                  <li data-i18n="almightyFeature1">Неуязвим, убить его нельзя.</li>
+                  <li data-i18n="almightyFeature2">Не нуждается в ресурсах и сундуках.</li>
+                  <li data-i18n="almightyFeature3">Для атаки оружие не требуется.</li>
+                  <li data-i18n="almightyFeature4">Яйцо доступно во вкладке мода в творческом инвентаре.</li>
+                </ul>
+              </article>
+            </div>
+            <p class="subtle-caption" data-i18n="eggTextureNote">Оба яйца используют ванильную текстуру яйца призыва. Отдельная текстура для них не нужна.</p>
+          </section>
+
+          <section class="subsection" id="guide-1-2">
+            <h3 class="subsection-title"><span class="sub-number">1.2</span><span data-i18n="s12Title">Крафт яйца Cortex AI</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4 data-i18n="cortexEggName">Яйцо Cortex AI</h4>
+                <p data-i18n="cortexEggText">Рецепт создания обычного помощника для выживания.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта яйца Cortex AI" data-i18n-aria="ariaRecipeEgg">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol pumpkin"><svg class="glyph pumpkin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6q-1-3 2-4M7 6q5-2 10 0c6-1 6 14 0 14q-5 2-10 0C1 20 1 5 7 6Zm0 4 2 2H7Zm10 0-2 2h2ZM7 15l3 2 2-1 2 1 3-2"/></svg></span><small data-i18n="carvedPumpkin">Вырезанная тыква</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell"><span class="item-symbol iron"><svg class="glyph iron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M7 7l5-2"/></svg></span><small data-i18n="ironBlock">Блок железа</small></div><div class="craft-cell"><span class="item-symbol redstone"><svg class="glyph redstone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M5 12l3 2m8 2 3-2"/></svg></span><small data-i18n="redstoneBlock">Блок редстоуна</small></div><div class="craft-cell"><span class="item-symbol iron"><svg class="glyph iron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M7 7l5-2"/></svg></span><small data-i18n="ironBlock">Блок железа</small></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol amethyst"><svg class="glyph amethyst" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 6 9l8-7 5 6-3 10-12 2Zm0 0 7-9 3-9m-3 9 8-3m-8 3 5 7"/></svg></span><small data-i18n="amethystShard">Осколок аметиста</small></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph egg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2c-4 0-8 9-8 13a8 7 0 0 0 16 0c0-4-4-13-8-13ZM10 8l2-2 2 2-2 2Zm4 7 2-2 1 2-2 2Zm-6 0h1v1H8Z"/></svg></span><strong data-i18n="cortexEggName">Яйцо Cortex AI</strong></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-3">
+            <h3 class="subsection-title"><span class="sub-number">1.3</span><span data-i18n="s13Title">Крафт Controller</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4>Controller</h4>
+                <p data-i18n="controllerRecipeText">Предмет для указания области, взаимодействия с сундуками и управления помощником.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта Controller" data-i18n-aria="ariaRecipeController">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol amethyst"><svg class="glyph amethyst" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 6 9l8-7 5 6-3 10-12 2Zm0 0 7-9 3-9m-3 9 8-3m-8 3 5 7"/></svg></span><small data-i18n="amethystShard">Осколок аметиста</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol stick"><svg class="glyph stick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 18 3l3 2L6 21ZM9 13l3 2"/></svg></span><small data-i18n="stick">Палка</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol stick"><svg class="glyph stick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 18 3l3 2L6 21ZM9 13l3 2"/></svg></span><small data-i18n="stick">Палка</small></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph wand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 15 7l2 2L5 21ZM18 2v4m-2-2h4M7 5v5M4.5 7.5h5M19 13v6m-3-3h6"/></svg></span><strong>Controller</strong></div>
+              </div>
+              <div class="recipe-footnote" data-i18n="controllerTextureNote">Используется ванильная текстура палки с эффектом зачарования. Новая текстура не добавляется.</div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-4">
+            <h3 class="subsection-title"><span class="sub-number">1.4</span><span data-i18n="s14Title">Крафт Spawn plate</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4>Spawn plate</h4>
+                <p data-i18n="spawnPlateRecipeText">Плита, на которой привязанный Cortex AI сможет возродиться после смерти.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта Spawn plate" data-i18n-aria="ariaRecipePlate">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol dust"><svg class="glyph dust" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 17l5-4 3-5 4 2 3 4 5 3-10 3Zm5-4 5 2 5-1M12 4h.3M5 9h.3M18 7h.3"/></svg></span><small data-i18n="redstoneDust">Редстоун-пыль</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol pressure"><svg class="glyph pressure" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12 12 7l10 5-10 5ZM2 12v3l10 5 10-5v-3m-10 5v3"/></svg></span><small data-i18n="stonePressurePlate">Каменная нажимная плита</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell empty"></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph plate" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l10-5 10 5-10 5ZM2 13v3l10 5 10-5v-3M12 13V2M8 6l4-4 4 4"/></svg></span><strong>Spawn plate</strong></div>
+              </div>
+              <div class="recipe-footnote" data-i18n="spawnTextureNote">Блок использует ванильную текстуру нажимной плиты.</div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-5">
+            <h3 class="subsection-title"><span class="sub-number">1.5</span><span data-i18n="s15Title">Привязка Spawn plate и возрождение</span></h3>
+            <div class="instruction-card glass-card">
+              <ol class="numbered-instructions">
+                <li><span data-i18n="bindStep1">Возьми Spawn plate в руку.</span></li>
+                <li><span data-i18n="bindStep2">Нажми ПКМ по нужному помощнику. Плита запомнит, к кому она привязана.</span></li>
+                <li><span data-i18n="bindStep3">Поставь Spawn plate в удобном месте.</span></li>
+                <li><span data-i18n="bindStep4">После установки в чат придёт сообщение, что помощник может возрождаться на этой плите.</span></li>
+              </ol>
+              <div class="callout success-callout"><span class="callout-icon">✓</span><p data-i18n="respawnNote">Если привязанный Cortex AI погибнет, он появится на Spawn plate без предметов в инвентаре.</p></div>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 2 -->
+        <article class="chapter" id="chapter-2" data-chapter="2">
+          <header class="chapter-header">
+            <span class="chapter-number">02</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-2" data-i18n="chapter2Title">Команды, Controller и LAN</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-2-1">
+            <h3 class="subsection-title"><span class="sub-number">2.1</span><span data-i18n="s21Title">Управление через чат</span></h3>
+            <div class="glass-card content-card">
+              <p data-i18n="chatPrefixText">Все команды отправляются обычным текстовым сообщением в чат и начинаются с восклицательного знака <code>!</code>. Русский и английский языки команд поддерживаются независимо от языка Minecraft. Голосовой чат и TTS не используются.</p>
+              <div class="command-examples">
+                <div class="command-row"><code>!построй дом</code><span data-i18n="cmdBuild">Построить дом</span></div>
+                <div class="command-row"><code>!build house</code><span data-i18n="cmdBuildEn">Та же команда на английском</span></div>
+                <div class="command-row"><code>!построй мост через реку</code><span data-i18n="cmdBridge">Построить мост через реку</span></div>
+                <div class="command-row"><code>!вырой яму 7×7</code><span data-i18n="cmdDig">Выкопать область указанного размера</span></div>
+                <div class="command-row"><code>!добудь 10 дуба</code><span data-i18n="cmdGather">Добыть ресурсы</span></div>
+                <div class="command-row"><code>!принеси мне меч</code><span data-i18n="cmdBring">Принести предмет</span></div>
+                <div class="command-row"><code>!поставь факелы</code><span data-i18n="cmdTorches">Поставить факелы</span></div>
+                <div class="command-row"><code>!копать вниз</code><span data-i18n="cmdDigDown">Копать вниз</span></div>
+                <div class="command-row"><code>!следуй за мной</code><span data-i18n="cmdFollow">Следовать за игроком</span></div>
+                <div class="command-row"><code>!защищай</code><span data-i18n="cmdDefend">Защищать игрока</span></div>
+                <div class="command-row"><code>!атакуй зомби</code><span data-i18n="cmdAttack">Атаковать указанную сущность</span></div>
+                <div class="command-row"><code>!возьми в руку меч</code><span data-i18n="cmdHold">Взять предмет в руку</span></div>
+                <div class="command-row"><code>!скрафти шестерню Create</code><span data-i18n="cmdCraft">Создать предмет из Create</span></div>
+                <div class="command-row"><code>!скрафти себе верстак</code><span data-i18n="cmdWorkbench">Самостоятельно создать верстак</span></div>
+                <div class="command-row"><code>!сходи в шахту накопай 32 редстоун-пыли</code><span data-i18n="cmdMine">Спуститься в шахту и добыть заданное количество</span></div>
+                <div class="command-row"><code>!собери мне дирижабль</code><span data-i18n="cmdAirship">Собрать корпус дирижабля</span></div>
+              </div>
+              <div class="two-note-grid">
+                <div class="mini-note"><strong data-i18n="autocompleteTitle">Автодополнение</strong><p data-i18n="autocompleteText">При вводе <code>!</code> появляются подсказки, как у ванильных команд. Список не ограничивает понимание помощника.</p></div>
+                <div class="mini-note"><strong data-i18n="languageTitle">Язык команд</strong><p data-i18n="languageText">Подсказки отображаются на языке Minecraft, но команды на русском и английском работают всегда.</p></div>
+              </div>
+              <div class="command-pills"><code>построй</code><code>выкопай</code><code>принеси</code><code>добудь</code><code>следуй</code><code>защищай</code><code>атакуй</code><code>скрафти</code><code>сходи в шахту</code><code>собери</code></div>
+              <div class="control-commands"><span><code>!стоп</code><small data-i18n="stopDesc">Остановить текущую задачу</small></span><span><code>!отмени</code><small data-i18n="cancelDesc">Отменить действие</small></span><span><code>!продолжай</code><small data-i18n="continueDesc">Продолжить работу</small></span></div>
+              <p class="subtle-caption" data-i18n="contextNote">Cortex учитывает контекст команды. Если задача сформулирована неясно, помощник попросит уточнение.</p>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-2-2">
+            <h3 class="subsection-title"><span class="sub-number">2.2</span><span data-i18n="s22Title">Все действия Controller</span></h3>
+            <div class="controller-list">
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⌖</span><div><h4 data-i18n="selectAreaTitle">Выбор области — ПКМ по блокам</h4><p data-i18n="selectAreaText">Если задача требует места или границ (например, дом, мост, стена, яма или туннель), возьми Controller в руку. ПКМ по первому блоку задаёт начало, ПКМ по второму — конец. Между точками отображается выделение области.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⇧</span><div><h4 data-i18n="takeChestTitle">Забрать ресурсы — Shift + ПКМ по сундуку</h4><p data-i18n="takeChestText">Cortex AI подойдёт к сундуку, возьмёт нужные для задачи предметы и отправится выполнять команду. Действие работает с обеими версиями помощника.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⇩</span><div><h4 data-i18n="putChestTitle">Выгрузить инвентарь — ПКМ по сундуку</h4><p data-i18n="putChestText">При обычном ПКМ сундук не открывается: помощник складывает в него все предметы из своего инвентаря.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">🥚</span><div><h4 data-i18n="despawnTitle">Убрать помощника в яйцо — Shift + ПКМ по нему</h4><p data-i18n="despawnText">Помощник исчезает и оставляет своё яйцо призыва. Яйцо можно подобрать и использовать повторно.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⚔</span><div><h4 data-i18n="targetTitle">Выбрать цель атаки — удар Controller по сущности</h4><p data-i18n="targetText">Cortex AI начнёт защищать хозяина от выбранной сущности, только если в его инвентаре есть меч или топор; без оружия ничего не произойдёт. Cortex Almighty атакует сразу, оружие ему не требуется.</p></div>
+              </article>
+            </div>
+            <div class="callout info-callout"><span class="callout-icon">i</span><p data-i18n="controllerNoNeed">Для команд без координат Controller не нужен: например, «следуй», «защищай», «атакуй моба», «возьми в руку предмет», «принеси из сундука», «скрафти» или «сходи в шахту».</p></div>
+          </section>
+
+          <section class="subsection" id="guide-2-3">
+            <h3 class="subsection-title"><span class="sub-number">2.3</span><span data-i18n="s23Title">Игра по локальной сети (LAN)</span></h3>
+            <div class="glass-card content-card">
+              <div class="lan-limit"><span class="lan-big">1</span><div><strong data-i18n="oneNpcTitle">Один помощник на весь сервер</strong><p data-i18n="oneNpcText">В мире по локальной сети одновременно может быть создан только один помощник.</p></div></div>
+              <ul class="feature-list lan-list">
+                <li data-i18n="lanRule1">Управлять помощником может только игрок, который его создал. Команды остальных игроков игнорируются.</li>
+                <li data-i18n="lanRule2">Остальным участникам LAN не обязательно устанавливать Cortex.</li>
+                <li data-i18n="lanRule3">Для других игроков помощник выглядит как обычный Стив либо как загруженный скин; ник — Cortex, если он не был изменён в настройках.</li>
+              </ul>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 3 -->
+        <article class="chapter" id="chapter-3" data-chapter="3">
+          <header class="chapter-header">
+            <span class="chapter-number">03</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-3" data-i18n="chapter3Title">Create, чертежи и аддоны</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-3-1">
+            <h3 class="subsection-title"><span class="sub-number">3.1</span><span data-i18n="s31Title">Строительство по чертежам Create (.nbt)</span></h3>
+            <div class="glass-card content-card blueprint-card">
+              <div class="blueprint-visual" aria-hidden="true"><div class="blueprint-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="blueprint-file">.NBT</div></div>
+              <div><p data-i18n="blueprintText">Cortex умеет строить по чертежам Create в формате <code>.nbt</code>. Он может размещать блоки чертежа, в том числе блоки установленных аддонов Create.</p><p data-i18n="blueprintMechanisms">По чертежам можно собирать подвижные механизмы: ворота, лифты, мельницы и дробилки. О ходе выполнения помощник сообщает в чат.</p>
+                <div class="callout info-callout"><span class="callout-icon">i</span><p data-i18n="schematicSourceNote">Готовые схемы для Create можно искать и брать в сообществе на <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod.com</a>. Перед использованием проверь формат схемы: для Cortex нужен файл <code>.nbt</code>, а также наличие необходимых модов и аддонов.</p></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-3-2">
+            <h3 class="subsection-title"><span class="sub-number">3.2</span><span data-i18n="s32Title">Совместимость с Create и аддонами</span></h3>
+            <div class="glass-card content-card">
+              <p data-i18n="addonsText">Помощник работает с базовым Create и его аддонами, включая Create: Aeronautics. Поддерживаемые предметы и блоки определяются по зарегистрированным в игре объектам, а не по заранее заданному списку.</p>
+              <div class="addon-capabilities">
+                <div><span>01</span><p data-i18n="addonFeature1">Получать предметы и блоки аддонов из сундуков; Cortex Almighty может брать их из пустоты.</p></div>
+                <div><span>02</span><p data-i18n="addonFeature2">Крафтить предметы и блоки аддонов по команде «скрафти…».</p></div>
+                <div><span>03</span><p data-i18n="addonFeature3">Использовать блоки аддонов при строительстве и в чертежах .nbt.</p></div>
+                <div><span>04</span><p data-i18n="addonFeature4">Собирать подвижные механизмы из блоков аддонов, например пропеллеры и дирижабли Aeronautics.</p></div>
+              </div>
+              <div class="callout warning-callout"><span class="callout-icon">!</span><p data-i18n="addonMissingNote">Если нужный аддон не установлен, команда с его предметом или блоком вернёт ошибку 403 и укажет, какой аддон требуется.</p></div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-3-3">
+            <h3 class="subsection-title"><span class="sub-number">3.3</span><span data-i18n="s33Title">Сборка дирижаблей Create: Aeronautics</span></h3>
+            <div class="glass-card content-card">
+              <div class="airship-banner"><span class="airship-icon">✈</span><div><span class="recipe-kicker" data-i18n="addonExample">ПРИМЕР РАБОТЫ С АДДОНОМ</span><h4>Create: Aeronautics</h4></div></div>
+              <p data-i18n="airshipText">По команде «собери мне дирижабль» Cortex строит корпус из блоков аддона и склеивает блоки клеем. Cortex AI сначала сообщает, какие блоки и материалы нужны, затем берёт их из сундука через Controller или просит у хозяина. Cortex Almighty сразу использует нужные блоки.</p>
+              <div class="process-line">
+                <div><b>01</b><span data-i18n="airshipStep1">Подготовить блоки и материалы</span></div>
+                <div><b>02</b><span data-i18n="airshipStep2">Построить корпус</span></div>
+                <div><b>03</b><span data-i18n="airshipStep3">Склеить блоки</span></div>
+                <div><b>04</b><span data-i18n="airshipStep4">Игрок собирает физический объект инструментом аддона</span></div>
+              </div>
+              <div class="callout warning-callout"><span class="callout-icon">!</span><p data-i18n="physicsNote">Cortex не создаёт физический объект и не запускает дирижабль. Он только строит и склеивает корпус. После этого игрок сам превращает конструкцию в физический объект инструментом Aeronautics. Помощник проверяет сборку корпуса, но не гарантирует, что конструкция полетит.</p></div>
+              <p class="quote-line" data-i18n="airshipQuote">«Корпус собран и склеен. Чтобы он полетел, собери его в физический объект сам — я этого не делаю».</p>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 4 -->
+        <article class="chapter" id="chapter-4" data-chapter="4">
+          <header class="chapter-header">
+            <span class="chapter-number">04</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-4" data-i18n="chapter4Title">Решение проблем и коды ошибок</h2></div>
+          </header>
+          <div class="error-intro glass-card">
+            <p data-i18n="errorIntro">Ошибки Cortex выводятся в чат в формате <code>[Cortex] Ошибка 1XX: текст</code> с понятным сообщением на языке Minecraft. Они не должны приводить к вылету игры или остановке мода: после сообщения помощник ожидает следующую команду.</p>
+            <div class="error-legend"><span><b>1XX</b><small data-i18n="legendApi">API</small></span><span><b>2XX</b><small data-i18n="legendCommands">Команды и действия</small></span><span><b>3XX</b><small data-i18n="legendNpc">Помощник и LAN</small></span><span><b>4XX</b><small data-i18n="legendCreate">Create и чертежи</small></span></div>
+          </div>
+
+          <section class="subsection error-group" id="guide-4-1">
+            <h3 class="subsection-title"><span class="sub-number">4.1</span><span data-i18n="s41Title">Ошибки API — 1XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">101</span><span class="error-name" data-i18n="e101Name">API-ключ не введён</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e101Cause">В настройках Cortex нет API-ключа. Помощнику нечем авторизоваться у сервиса.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e101Fix1">Открой настройки через шестерёнку в главном меню Minecraft рядом с «Одиночная игра».</li><li data-i18n="e101Fix2">Создай ключ в GroqCloud или Google AI Studio.</li><li data-i18n="e101Fix3">Вставь ключ в поле API-ключа и сохрани настройки.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">102</span><span class="error-name" data-i18n="e102Name">API-ключ недействителен</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e102Cause">Сервис отклонил переданный ключ: он может быть скопирован с ошибкой, отозван или относиться к другому сервису.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e102Fix1">Проверь, что скопировал ключ целиком, без пробелов в начале и конце.</li><li data-i18n="e102Fix2">Убедись, что ключ создан у того провайдера, для которого выбрана модель.</li><li data-i18n="e102Fix3">При необходимости создай новый ключ и замени старый в настройках Cortex.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">103</span><span class="error-name" data-i18n="e103Name">Превышен лимит запросов API</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e103Cause">Провайдер временно не принимает новые запросы из-за лимита частоты или количества обращений.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e103Fix1">Сделай паузу и повтори команду позже.</li><li data-i18n="e103Fix2">Проверь ограничения и состояние лимитов в панели выбранного провайдера.</li><li data-i18n="e103Fix3">При необходимости используй другой доступный ключ или модель, разрешённую для этого сервиса.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">104</span><span class="error-name" data-i18n="e104Name">Не удалось подключиться к сервису</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e104Cause">Нет подключения к интернету или API-сервис временно недоступен.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e104Fix1">Проверь подключение к интернету.</li><li data-i18n="e104Fix2">Убедись, что адрес сервиса доступен и у провайдера нет сбоя.</li><li data-i18n="e104Fix3">Повтори команду после восстановления соединения.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">105</span><span class="error-name" data-i18n="e105Name">Модель недоступна для этого ключа</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e105Cause">Выбранная модель не доступна для текущего API-ключа или провайдера.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e105Fix1">Открой настройки Cortex через шестерёнку.</li><li data-i18n="e105Fix2">Выбери модель, доступную для текущего ключа и сервиса.</li><li data-i18n="e105Fix3">Если список моделей недоступен, проверь название и доступность модели в панели провайдера.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">106</span><span class="error-name" data-i18n="e106Name">Лимит токенов исчерпан — 100%</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e106Cause">Расход API-ключа достиг 100% доступного лимита.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e106Fix1">Проверь расход и ограничения в панели провайдера.</li><li data-i18n="e106Fix2">Дождись обновления лимита либо используй другой действующий API-ключ.</li><li data-i18n="e106Fix3">При доступности выбери более лёгкую модель в настройках Cortex.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-2">
+            <h3 class="subsection-title"><span class="sub-number">4.2</span><span data-i18n="s42Title">Ошибки команд и ресурсов — 2XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">201</span><span class="error-name" data-i18n="e201Name">Команда непонятна</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e201Cause">Помощник не смог определить, какое действие требуется выполнить.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e201Fix1">Переформулируй команду, начав её с <code>!</code>.</li><li data-i18n="e201Fix2">Назови конкретное действие, объект и нужное количество или место.</li><li data-i18n="e201Fix3">Ответь на уточняющий вопрос помощника, если он его задал.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">202</span><span class="error-name" data-i18n="e202Name">Для задачи нужен Controller</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e202Cause">Команда требует выбрать место или границы, но Controller не находится в руке игрока.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e202Fix1">Возьми Controller в активную руку.</li><li data-i18n="e202Fix2">ПКМ по первому блоку, чтобы отметить начало области.</li><li data-i18n="e202Fix3">ПКМ по второму блоку, чтобы отметить конец области.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">203</span><span class="error-name" data-i18n="e203Name">Отмечено не две точки</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e203Cause">Для выбора области требуется ровно две точки, но отмечено меньше или больше.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e203Fix1">Начни выбор области заново.</li><li data-i18n="e203Fix2">Отметь ПКМ по блоку первую точку — начало.</li><li data-i18n="e203Fix3">Отметь ПКМ по блоку вторую точку — конец. Не добавляй третью точку.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">204</span><span class="error-name" data-i18n="e204Name">Область слишком большая</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e204Cause">Выбранная область превышает установленный лимит количества блоков.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e204Fix1">Уменьши размеры выделенной области.</li><li data-i18n="e204Fix2">Раздели большую постройку на несколько меньших задач.</li><li data-i18n="e204Fix3">Снова отметь начало и конец Controller. Точное значение лимита в описании мода не указано.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">205</span><span class="error-name" data-i18n="e205Name">Нет подходящего инструмента или предмета</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e205Cause">Для выполнения действия помощнику не хватает подходящего инструмента или предмета.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e205Fix1">Посмотри, какой инструмент или предмет требует текущая задача.</li><li data-i18n="e205Fix2">Передай подходящий предмет помощнику или положи его в доступный сундук.</li><li data-i18n="e205Fix3">Для атаки Cortex AI проверь, что у него в инвентаре есть меч или топор.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">206</span><span class="error-name" data-i18n="e206Name">Не хватает материалов</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e206Cause">Cortex AI не располагает всеми ресурсами, необходимыми для задачи. Помощник должен сообщить, каких предметов и в каком количестве не хватает.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e206Fix1">Прочитай сообщение Cortex и выпиши названия предметов и количество.</li><li data-i18n="e206Fix2">Положи недостающие ресурсы в сундук рядом с помощником.</li><li data-i18n="e206Fix3">Возьми Controller и используй Shift + ПКМ по сундуку, чтобы помощник забрал нужные предметы.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">207</span><span class="error-name" data-i18n="e207Name">Поблизости нет сундука или верстака</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e207Cause">Для получения ресурсов или крафта не найден подходящий сундук либо верстак поблизости.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e207Fix1">Для передачи ресурсов поставь рядом сундук с нужными предметами.</li><li data-i18n="e207Fix2">Для крафта поставь поблизости верстак.</li><li data-i18n="e207Fix3">Если верстака нет, Cortex AI может сделать его самостоятельно при наличии материалов.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">208</span><span class="error-name" data-i18n="e208Name">Другая задача уже выполняется</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e208Cause">Помощник уже занят выполнением другой задачи.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e208Fix1">Дождись завершения текущей задачи и затем отправь новую команду.</li><li data-i18n="e208Fix2">Чтобы остановить текущую работу, отправь <code>!стоп</code>.</li><li data-i18n="e208Fix3">После остановки или завершения повтори нужную команду.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-3">
+            <h3 class="subsection-title"><span class="sub-number">4.3</span><span data-i18n="s43Title">Ошибки помощника и LAN — 3XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">301</span><span class="error-name" data-i18n="e301Name">Помощник уже создан на сервере</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e301Cause">На сервере уже есть помощник. По правилам LAN допускается только один помощник на весь сервер.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e301Fix1">Найди уже созданного помощника в мире.</li><li data-i18n="e301Fix2">Используй его вместо создания второго.</li><li data-i18n="e301Fix3">При необходимости убери текущего помощника в яйцо через Shift + ПКМ Controller по нему.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">302</span><span class="error-name" data-i18n="e302Name">Управлять может только создатель</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e302Cause">Команду отправил игрок, который не создавал помощника.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e302Fix1">Отправляй команды с аккаунта игрока, который создал помощника.</li><li data-i18n="e302Fix2">Другим участникам LAN нужно попросить владельца помощника управлять им.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">303</span><span class="error-name" data-i18n="e303Name">Spawn plate не привязана</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e303Cause">Плита не запомнила помощника, поэтому не может использоваться для его возрождения.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e303Fix1">Возьми Spawn plate в руку.</li><li data-i18n="e303Fix2">Нажми ПКМ по нужному Cortex AI, чтобы привязать плиту.</li><li data-i18n="e303Fix3">Поставь плиту в удобное место и дождись сообщения в чате.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">304</span><span class="error-name" data-i18n="e304Name">Помощник не может возродиться</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e304Cause">Привязанная Spawn plate сломана или не установлена в мире.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e304Fix1">Проверь, что Spawn plate существует и установлена в мире.</li><li data-i18n="e304Fix2">Если плита сломана или потеряна, создай и установи новую.</li><li data-i18n="e304Fix3">Снова привяжи Spawn plate к Cortex AI: возьми её в руку и нажми ПКМ по помощнику.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">305</span><span class="error-name" data-i18n="e305Name">Неверный формат файла скина</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e305Cause">Файл не является PNG или имеет неподдерживаемый размер.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e305Fix1">Подготовь файл скина в формате PNG.</li><li data-i18n="e305Fix2">Проверь, что размер изображения поддерживается Minecraft и модом. Точные размеры в описании мода не заданы.</li><li data-i18n="e305Fix3">Загрузи исправленный файл через настройки Cortex в главном меню.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-4">
+            <h3 class="subsection-title"><span class="sub-number">4.4</span><span data-i18n="s44Title">Ошибки Create и чертежей — 4XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">401</span><span class="error-name" data-i18n="e401Name">Чертёж Create не найден или повреждён</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e401Cause">Файл чертежа Create в формате <code>.nbt</code> отсутствует или повреждён.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e401Fix1">Проверь, что нужный файл .nbt существует и доступен в игре.</li><li data-i18n="e401Fix2">Если файл повреждён, создай или экспортируй чертёж Create заново.</li><li data-i18n="e401Fix3">Повтори команду с исправленным чертежом.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">402</span><span class="error-name" data-i18n="e402Name">Механизм Create не запустился</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e402Cause">Механизм не запустился. Возможные причины: не хватает клея, отсутствует вращение или возникла перегрузка.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e402Fix1">Проверь соединения и убедись, что необходимые блоки конструкции склеены.</li><li data-i18n="e402Fix2">Проверь источник и наличие вращения в механизме.</li><li data-i18n="e402Fix3">Проверь механизм на перегрузку и устрани её, если она есть.</li><li data-i18n="e402Fix4">После исправлений повторно проверь запуск механизма.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">403</span><span class="error-name" data-i18n="e403Name">Аддон не установлен</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e403Cause">Команда использует предмет или блок аддона Create, который не установлен у игрока. В сообщении указывается необходимый аддон.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e403Fix1">Прочитай сообщение Cortex и определи, какой именно аддон требуется.</li><li data-i18n="e403Fix2">Установи этот аддон в используемую сборку Minecraft и проверь совместимость с NeoForge 1.21.1.</li><li data-i18n="e403Fix3">Перезапусти игру с установленным аддоном и повтори команду.</li></ol></div></details>
+            </div>
+          </section>
+          <p class="subtle-caption source-limit-note" data-i18n="limitsNote">Примечание: в описании мода не указаны числовой лимит блоков для ошибки 204 и точные размеры PNG-скина для ошибки 305. Здесь не подставлены неподтверждённые значения.</p>
+        </article>
+
+        <section class="about-card glass-card guide-about" id="about-guide">
+          <div class="about-heading">
+            <span class="about-symbol">C</span>
+            <div><p class="eyebrow" data-i18n="aboutEyebrow">О ПРОЕКТЕ</p><h2>Cortex</h2></div>
+          </div>
+          <p class="about-copy" data-i18n="aboutText">Cortex — ИИ-помощник для Minecraft на NeoForge 1.21.1. Он принимает письменные команды через чат, помогает строить, добывать ресурсы, крафтить предметы, работать с чертежами Create и взаимодействовать с аддонами. В моде есть два помощника: ресурсозависимый Cortex AI для выживания и Cortex Almighty для творческого режима.</p>
+          <div class="feature-chips"><span data-i18n="featureChat">Команды через чат</span><span data-i18n="featureBuild">Строительство</span><span data-i18n="featureCreate">Create и аддоны</span><span data-i18n="featureLan">Локальная сеть</span></div>
+          <div class="footer-links">
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">GroqCloud API Keys <span>↗</span></a>
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio API Keys <span>↗</span></a>
+            <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod <span>↗</span></a>
+            <a href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">Скачать мод на GitHub <span>↗</span></a>
+            <a href="https://dalink.to/toxicworn" target="_blank" rel="noopener noreferrer" data-i18n="supportLink">Поддержать разработчика <span>↗</span></a>
+            <a href="mailto:dev.skyshield@gmail.com?subject=Cortex%20mod%3A%20suggestion%20or%20issue&body=Hello%2C%20Cortex%20mod%20developer%2C%0D%0A%0D%0AI%20have%20a%20suggestion%20/%20issue%3A%0D%0A%0D%0A" data-i18n="issueLink">Сообщить о проблеме / предложить идею <span>↗</span></a>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <footer class="site-footer"><span>© Cortex</span><span data-i18n="footerText">Документация сообщества · NeoForge 1.21.1</span></footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
