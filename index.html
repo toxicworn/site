@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cortex AI — API Setup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+
+  <main class="container">
+    <div class="glass-card">
+      <header class="card-header">
+        <div class="title-group">
+          <div class="app-icon">C</div>
+          <div>
+            <h1>Cortex AI</h1>
+            <p class="subtitle" data-i18n="subtitle">ИИ-помощник для Minecraft</p>
+          </div>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </header>
+
+      <section class="intro-box">
+        <p data-i18n="intro">
+          Для работы мода <strong>Cortex</strong> требуется API-ключ. Если у вас его ещё нет — не проблема. Получить ключ можно абсолютно бесплатно за пару минут.
+        </p>
+      </section>
+
+      <section class="steps">
+        <h2 data-i18n="stepsTitle">Как получить и настроить ключ:</h2>
+
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <h3 data-i18n="step1Title">Откройте GroqCloud</h3>
+            <p data-i18n="step1Desc">Перейдите в панель управления ключами и создайте бесплатный аккаунт.</p>
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer" class="ios-button" data-i18n="groqBtn">
+              Перейти на console.groq.com ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <h3 data-i18n="step2Title">Создайте API-ключ</h3>
+            <p data-i18n="step2Desc">Нажмите кнопку <strong>Create API Key</strong>, задайте любое имя и скопируйте полученный ключ.</p>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <h3 data-i18n="step3Title">Вставьте ключ в игру</h3>
+            <p data-i18n="step3Desc">Запустите Minecraft, нажмите на <strong>иконку шестерёнки</strong> в главном меню рядом с кнопкой «Одиночная игра» и вставьте скопированный ключ в открывшееся поле.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer class="card-footer">
+        <div class="status-badge">
+          <span class="dot"></span>
+          <span data-i18n="readyText">Всё готово! Приятной игры с Cortex.</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
