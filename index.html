@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Официальная документация мода Cortex для Minecraft NeoForge 1.21.1.">
+  <title>Cortex — Документация</title>
+  <link href="style.css" rel="stylesheet">
+</head>
+<body id="top">
+  <div class="read-line" aria-hidden="true"></div>
+  <div class="notice" role="status" aria-atomic="true"></div>
+  <button class="up" type="button" aria-label="Наверх" data-i18n-aria="toTop" title="Наверх" data-i18n-title="toTop" inert>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l7-7 7 7M12 5v15"/></svg>
+  </button>
+  <div class="background-effects" aria-hidden="true">
+    <span class="glow glow-one"></span>
+    <span class="glow glow-two"></span>
+    <span class="glow glow-three"></span>
+    <span class="noise"></span>
+  </div>
+
+  <main class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Cortex — в начало" data-i18n-aria="ariaHome">
+        <span class="brand-mark" aria-hidden="true"><span>C</span><i></i></span>
+        <span class="brand-copy">
+          <span class="brand-name">Cortex</span>
+          <span class="brand-subtitle" data-i18n="brandSubtitle">ИИ-помощник для Minecraft</span>
+        </span>
+      </a>
+      <div class="header-badges">
+        <span class="status-pill"><span class="status-dot"></span><span data-i18n="docsLabel">Документация</span></span>
+        <span class="version-pill">NeoForge 1.21.1</span>
+      </div>
+    </header>
+
+    <nav class="tabbar" role="tablist" aria-label="Основная навигация" data-i18n-aria="ariaNav">
+      <span class="tab-indicator" aria-hidden="true"></span>
+      <button class="tab-button active" type="button" role="tab" id="tab-api" data-tab="api" aria-controls="panel-api" aria-selected="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Z"/><path d="m19.4 13.5 1.1.9-1.6 2.8-1.4-.5a7.9 7.9 0 0 1-1.5.9l-.2 1.5h-3.3l-.2-1.5a7.9 7.9 0 0 1-1.5-.9l-1.4.5-1.6-2.8 1.1-.9a8 8 0 0 1 0-1.8l-1.1-.9 1.6-2.8 1.4.5a7.9 7.9 0 0 1 1.5-.9l.2-1.5h3.3l.2 1.5a7.9 7.9 0 0 1 1.5.9l1.4-.5 1.6 2.8-1.1.9a8 8 0 0 1 0 1.8Z"/></svg>
+        <span data-i18n="tabApi">API и Запуск</span>
+      </button>
+      <button class="tab-button" type="button" role="tab" id="tab-guide" data-tab="guide" aria-controls="panel-guide" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.2A2.2 2.2 0 0 1 6.7 3H20v16H6.7a2.2 2.2 0 0 0-2.2 2.2V5.2Z"/><path d="M4.5 5.2v16M8 7h8M8 10.5h8M8 14h5"/></svg>
+        <span data-i18n="tabGuide">Гайд</span>
+      </button>
+      <button class="tab-button" type="button" role="tab" id="tab-privacy" data-tab="privacy" aria-controls="panel-privacy" aria-selected="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3 7.8 7.5 9.5 4.5-1.7 7.5-5 7.5-9.5V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.3-4.4"/></svg>
+        <span data-i18n="tabPrivacy">Политика</span>
+      </button>
+    </nav>
+
+    <div class="panels-wrap">
+      <!-- TAB 1: API AND SETUP -->
+      <section role="tabpanel" tabindex="0" class="tab-panel active" id="panel-api" data-panel="api" aria-labelledby="tab-api-heading">
+        <div class="page-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="apiEyebrow">НАЧАЛО РАБОТЫ</span></p>
+          <h1 id="tab-api-heading" data-i18n="apiTitle">Подключи интеллект<br><span class="text-gradient">к своему миру</span></h1>
+          <p class="lead" data-i18n="apiLead">Для работы Cortex нужен API-ключ нейросети. Поле принимает ключ любого поддерживаемого нейросетевого сервиса: ключ создаётся у провайдера и вводится в игре. Сам мод не содержит встроенного ключа.</p>
+          <a class="action-link" href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer"><span data-i18n="downloadMod">Скачать мод на GitHub</span><span aria-hidden="true">↗</span></a>
+        </div>
+
+        <section class="provider-section" aria-labelledby="provider-heading">
+          <div class="section-heading compact-heading">
+            <div>
+              <p class="eyebrow" data-i18n="providersEyebrow">ПРОВАЙДЕРЫ</p>
+              <h2 id="provider-heading" data-i18n="providersTitle">Где получить API-ключ</h2>
+            </div>
+            <span class="tiny-note" data-i18n="freeNote">Бесплатные варианты</span>
+          </div>
+
+          <div class="provider-grid">
+            <article class="glass-card provider-card">
+              <div class="provider-topline">
+                <span class="provider-logo groq-logo">G</span>
+                <span class="external-mark" aria-hidden="true">↗</span>
+              </div>
+              <h3>GroqCloud</h3>
+              <p data-i18n="groqDescription">Создай аккаунт и выпусти API-ключ в панели управления GroqCloud.</p>
+              <a class="action-link" href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="getKey">Получить ключ</span><span aria-hidden="true">↗</span>
+              </a>
+              <span class="provider-url">console.groq.com/keys</span>
+            </article>
+
+            <article class="glass-card provider-card">
+              <div class="provider-topline">
+                <span class="provider-logo google-logo">✦</span>
+                <span class="external-mark" aria-hidden="true">↗</span>
+              </div>
+              <h3>Google AI Studio</h3>
+              <p data-i18n="googleDescription">Создай API-ключ в Google AI Studio и используй доступную для него модель.</p>
+              <a class="action-link" href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="getKey">Получить ключ</span><span aria-hidden="true">↗</span>
+              </a>
+              <span class="provider-url">aistudio.google.com/app/apikey</span>
+            </article>
+          </div>
+          <p class="subtle-caption" data-i18n="providerNote">Доступность моделей и ограничения зависят от выбранного сервиса и API-ключа.</p>
+        </section>
+
+        <section class="setup-section" aria-labelledby="setup-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" data-i18n="setupEyebrow">БЫСТРЫЙ СТАРТ</p>
+              <h2 id="setup-heading" data-i18n="setupTitle">Первый запуск</h2>
+            </div>
+            <span class="section-index">01 — 03</span>
+          </div>
+
+          <div class="steps-list">
+            <article class="step-card glass-card">
+              <div class="step-number">01</div>
+              <div class="step-body">
+                <h3 data-i18n="installTitle">Установи мод</h3>
+                <p data-i18n="installText">Установи NeoForge для Minecraft 1.21.1, затем помести файл Cortex в папку <code>mods</code> своего игрового профиля.</p>
+                <div class="path-chip"><span class="path-dot"></span><code>.minecraft/mods</code></div>
+              </div>
+            </article>
+
+            <article class="step-card glass-card">
+              <div class="step-number">02</div>
+              <div class="step-body">
+                <h3 data-i18n="welcomeTitle">Заполни окно Welcome</h3>
+                <p data-i18n="welcomeText">При первом запуске откроется приветственное окно Cortex. Вставь API-ключ и выбери модель из списка, если сервис предоставляет доступный список моделей.</p>
+                <div class="step-hint"><span class="hint-icon">i</span><span data-i18n="welcomeHint">Ключ вводится самим игроком. Он не должен отображаться в чате или логах. Не публикуй его.</span></div>
+              </div>
+            </article>
+
+            <article class="step-card glass-card">
+              <div class="step-number">03</div>
+              <div class="step-body">
+                <h3 data-i18n="settingsTitle">Открой настройки Cortex</h3>
+                <p data-i18n="settingsText">Нажми на шестерёнку в главном меню Minecraft рядом с кнопкой «Одиночная игра». Там можно заменить API-ключ и модель, изменить ник помощника (по умолчанию <strong>Cortex</strong>, стандартный скин — Стив) и загрузить PNG-скин.</p>
+                <div class="settings-tags"><span data-i18n="tagApi">API-ключ</span><span data-i18n="tagModel">Модель</span><span data-i18n="tagNick">Ник</span><span data-i18n="tagSkin">PNG-скин</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="notice-card glass-card">
+          <div class="notice-icon" aria-hidden="true">◷</div>
+          <div>
+            <h3 data-i18n="usageTitle">Контроль расхода API</h3>
+            <p data-i18n="usageText">При расходе 50% и выше Cortex предупредит об этом в чате и предложит перейти на более лёгкую модель, если она доступна. Для подтверждения напиши <code>Y</code>, для отказа — <code>N</code>. При 100% лимита появляется ошибка 106.</p>
+          </div>
+        </aside>
+
+        <section class="about-card glass-card" id="about-api">
+          <div class="about-heading">
+            <span class="about-symbol">C</span>
+            <div>
+              <p class="eyebrow" data-i18n="aboutEyebrow">О ПРОЕКТЕ</p>
+              <h2>Cortex</h2>
+            </div>
+          </div>
+          <p class="about-copy" data-i18n="aboutText">Cortex — ИИ-помощник для Minecraft на NeoForge 1.21.1. Он принимает письменные команды через чат, помогает строить, добывать ресурсы, крафтить предметы, работать с чертежами Create и взаимодействовать с аддонами. В моде есть два помощника: ресурсозависимый Cortex AI для выживания и Cortex Almighty для творческого режима.</p>
+          <div class="feature-chips">
+            <span data-i18n="featureChat">Команды через чат</span><span data-i18n="featureBuild">Строительство</span><span data-i18n="featureCreate">Create и аддоны</span><span data-i18n="featureLan">Локальная сеть</span>
+          </div>
+          <div class="footer-links">
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">GroqCloud API Keys <span>↗</span></a>
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio API Keys <span>↗</span></a>
+            <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod <span>↗</span></a>
+            <a href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">Скачать мод на GitHub <span>↗</span></a>
+            <a href="https://dalink.to/toxicworn" target="_blank" rel="noopener noreferrer" data-i18n="supportLink">Поддержать разработчика <span>↗</span></a>
+            <a href="mailto:dev.skyshield@gmail.com?subject=Cortex%20mod%3A%20suggestion%20or%20issue&body=Hello%2C%20Cortex%20mod%20developer%2C%0D%0A%0D%0AI%20have%20a%20suggestion%20/%20issue%3A%0D%0A%0D%0A" data-i18n="issueLink">Сообщить о проблеме / предложить идею <span>↗</span></a>
+          </div>
+        </section>
+      </section>
+
+      <!-- TAB 2: GUIDE -->
+      <section role="tabpanel" tabindex="0" class="tab-panel" id="panel-guide" data-panel="guide" aria-labelledby="tab-guide-heading" hidden>
+        <div class="page-intro guide-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="guideEyebrow">РУКОВОДСТВО ПОЛЬЗОВАТЕЛЯ</span></p>
+          <h1 id="tab-guide-heading" data-i18n="guideTitle">Всё о возможностях<br><span class="text-gradient">Cortex</span></h1>
+          <p class="lead" data-i18n="guideLead">От первого появления помощника до сложных механизмов Create. Выбери нужную главу в оглавлении или пролистай руководство целиком.</p>
+        </div>
+
+        <search class="finder" aria-labelledby="finder-title">
+          <label for="query" id="finder-title" class="sr" data-i18n="findTitle">Поиск по руководству</label>
+          <div class="query-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+            <input id="query" type="search" placeholder="Команда, тема или код ошибки" data-i18n-placeholder="findHint" autocomplete="off" spellcheck="false" aria-controls="toc-groups" enterkeyhint="search">
+            <button type="button" id="clear" hidden aria-label="Очистить поиск" data-i18n-aria="clearQuery">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+            </button>
+          </div>
+          <div class="matches" role="status" aria-atomic="true"></div>
+        </search>
+        <nav class="toc-card glass-card" aria-labelledby="toc-heading">
+          <div class="toc-title-row">
+            <div>
+              <p class="eyebrow" data-i18n="tocEyebrow">БЫСТРАЯ НАВИГАЦИЯ</p>
+              <h2 id="toc-heading" data-i18n="tocTitle">Содержание</h2>
+            </div>
+            <span class="toc-icon" aria-hidden="true">☷</span>
+          </div>
+          <div class="toc-grid" id="toc-groups"></div>
+        </nav>
+
+        <!-- CHAPTER 1 -->
+        <article class="chapter" id="chapter-1" data-chapter="1">
+          <header class="chapter-header">
+            <span class="chapter-number">01</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-1" data-i18n="chapter1Title">Виды помощников и предметы</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-1-1">
+            <h3 class="subsection-title"><span class="sub-number">1.1</span><span data-i18n="s11Title">Два вида помощников</span></h3>
+            <div class="assistant-grid">
+              <article class="assistant-card glass-card">
+                <div class="assistant-icon ai-icon">C<span>✦</span></div>
+                <div class="assistant-label" data-i18n="survivalBadge">ВЫЖИВАНИЕ И ТВОРЧЕСКИЙ РЕЖИМ</div>
+                <h4>Cortex AI</h4>
+                <p data-i18n="survivalText">Обычный помощник. Доступен в выживании и творческом режиме, создаётся по рецепту. Ему нужны материалы: он сообщает в чат, что и в каком количестве требуется, и может брать ресурсы из сундука через Controller.</p>
+                <ul class="feature-list">
+                  <li data-i18n="survivalFeature1">Может умереть; инвентарь при смерти не сохраняется.</li>
+                  <li data-i18n="survivalFeature2">Возрождается на привязанной Spawn plate.</li>
+                  <li data-i18n="survivalFeature3">На него можно использовать зелья.</li>
+                  <li data-i18n="survivalFeature4">Для атаки ему нужен меч или топор в инвентаре.</li>
+                </ul>
+              </article>
+              <article class="assistant-card glass-card almighty-card">
+                <div class="assistant-icon almighty-icon">✧</div>
+                <div class="assistant-label" data-i18n="creativeBadge">ТОЛЬКО ТВОРЧЕСКИЙ РЕЖИМ</div>
+                <h4>Cortex Almighty</h4>
+                <p data-i18n="almightyText">Творческая версия помощника. Берёт нужные блоки и предметы из пустоты, не требует материалов и неуязвима. По просьбе хозяина может держать в руке любой предмет.</p>
+                <ul class="feature-list">
+                  <li data-i18n="almightyFeature1">Неуязвим, убить его нельзя.</li>
+                  <li data-i18n="almightyFeature2">Не нуждается в ресурсах и сундуках.</li>
+                  <li data-i18n="almightyFeature3">Для атаки оружие не требуется.</li>
+                  <li data-i18n="almightyFeature4">Яйцо доступно во вкладке мода в творческом инвентаре.</li>
+                </ul>
+              </article>
+            </div>
+            <p class="subtle-caption" data-i18n="eggTextureNote">Оба яйца используют ванильную текстуру яйца призыва. Отдельная текстура для них не нужна.</p>
+          </section>
+
+          <section class="subsection" id="guide-1-2">
+            <h3 class="subsection-title"><span class="sub-number">1.2</span><span data-i18n="s12Title">Крафт яйца Cortex AI</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4 data-i18n="cortexEggName">Яйцо Cortex AI</h4>
+                <p data-i18n="cortexEggText">Рецепт создания обычного помощника для выживания.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта яйца Cortex AI" data-i18n-aria="ariaRecipeEgg">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol pumpkin"><svg class="glyph pumpkin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6q-1-3 2-4M7 6q5-2 10 0c6-1 6 14 0 14q-5 2-10 0C1 20 1 5 7 6Zm0 4 2 2H7Zm10 0-2 2h2ZM7 15l3 2 2-1 2 1 3-2"/></svg></span><small data-i18n="carvedPumpkin">Вырезанная тыква</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell"><span class="item-symbol iron"><svg class="glyph iron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M7 7l5-2"/></svg></span><small data-i18n="ironBlock">Блок железа</small></div><div class="craft-cell"><span class="item-symbol redstone"><svg class="glyph redstone" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M5 12l3 2m8 2 3-2"/></svg></span><small data-i18n="redstoneBlock">Блок редстоуна</small></div><div class="craft-cell"><span class="item-symbol iron"><svg class="glyph iron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2 22 7v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10M7 7l5-2"/></svg></span><small data-i18n="ironBlock">Блок железа</small></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol amethyst"><svg class="glyph amethyst" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 6 9l8-7 5 6-3 10-12 2Zm0 0 7-9 3-9m-3 9 8-3m-8 3 5 7"/></svg></span><small data-i18n="amethystShard">Осколок аметиста</small></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph egg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2c-4 0-8 9-8 13a8 7 0 0 0 16 0c0-4-4-13-8-13ZM10 8l2-2 2 2-2 2Zm4 7 2-2 1 2-2 2Zm-6 0h1v1H8Z"/></svg></span><strong data-i18n="cortexEggName">Яйцо Cortex AI</strong></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-3">
+            <h3 class="subsection-title"><span class="sub-number">1.3</span><span data-i18n="s13Title">Крафт Controller</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4>Controller</h4>
+                <p data-i18n="controllerRecipeText">Предмет для указания области, взаимодействия с сундуками и управления помощником.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта Controller" data-i18n-aria="ariaRecipeController">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol amethyst"><svg class="glyph amethyst" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20 6 9l8-7 5 6-3 10-12 2Zm0 0 7-9 3-9m-3 9 8-3m-8 3 5 7"/></svg></span><small data-i18n="amethystShard">Осколок аметиста</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol stick"><svg class="glyph stick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 18 3l3 2L6 21ZM9 13l3 2"/></svg></span><small data-i18n="stick">Палка</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol stick"><svg class="glyph stick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 18 3l3 2L6 21ZM9 13l3 2"/></svg></span><small data-i18n="stick">Палка</small></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph wand" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 19 15 7l2 2L5 21ZM18 2v4m-2-2h4M7 5v5M4.5 7.5h5M19 13v6m-3-3h6"/></svg></span><strong>Controller</strong></div>
+              </div>
+              <div class="recipe-footnote" data-i18n="controllerTextureNote">Используется ванильная текстура палки с эффектом зачарования. Новая текстура не добавляется.</div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-4">
+            <h3 class="subsection-title"><span class="sub-number">1.4</span><span data-i18n="s14Title">Крафт Spawn plate</span></h3>
+            <div class="recipe-card glass-card">
+              <div class="recipe-info">
+                <span class="recipe-kicker" data-i18n="recipeLabel">РЕЦЕПТ ВЕРСТАКА</span>
+                <h4>Spawn plate</h4>
+                <p data-i18n="spawnPlateRecipeText">Плита, на которой привязанный Cortex AI сможет возродиться после смерти.</p>
+              </div>
+              <div class="crafting-area">
+                <div class="craft-grid" role="group" aria-label="Рецепт крафта Spawn plate" data-i18n-aria="ariaRecipePlate">
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol dust"><svg class="glyph dust" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 17l5-4 3-5 4 2 3 4 5 3-10 3Zm5-4 5 2 5-1M12 4h.3M5 9h.3M18 7h.3"/></svg></span><small data-i18n="redstoneDust">Редстоун-пыль</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell"><span class="item-symbol pressure"><svg class="glyph pressure" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12 12 7l10 5-10 5ZM2 12v3l10 5 10-5v-3m-10 5v3"/></svg></span><small data-i18n="stonePressurePlate">Каменная нажимная плита</small></div><div class="craft-cell empty"></div>
+                  <div class="craft-cell empty"></div><div class="craft-cell empty"></div><div class="craft-cell empty"></div>
+                </div>
+                <div class="craft-arrow" aria-hidden="true">→</div>
+                <div class="recipe-result"><span class="result-icon"><svg class="glyph plate" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 13l10-5 10 5-10 5ZM2 13v3l10 5 10-5v-3M12 13V2M8 6l4-4 4 4"/></svg></span><strong>Spawn plate</strong></div>
+              </div>
+              <div class="recipe-footnote" data-i18n="spawnTextureNote">Блок использует ванильную текстуру нажимной плиты.</div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-1-5">
+            <h3 class="subsection-title"><span class="sub-number">1.5</span><span data-i18n="s15Title">Привязка Spawn plate и возрождение</span></h3>
+            <div class="instruction-card glass-card">
+              <ol class="numbered-instructions">
+                <li><span data-i18n="bindStep1">Возьми Spawn plate в руку.</span></li>
+                <li><span data-i18n="bindStep2">Нажми ПКМ по нужному помощнику. Плита запомнит, к кому она привязана.</span></li>
+                <li><span data-i18n="bindStep3">Поставь Spawn plate в удобном месте.</span></li>
+                <li><span data-i18n="bindStep4">После установки в чат придёт сообщение, что помощник может возрождаться на этой плите.</span></li>
+              </ol>
+              <div class="callout success-callout"><span class="callout-icon">✓</span><p data-i18n="respawnNote">Если привязанный Cortex AI погибнет, он появится на Spawn plate без предметов в инвентаре.</p></div>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 2 -->
+        <article class="chapter" id="chapter-2" data-chapter="2">
+          <header class="chapter-header">
+            <span class="chapter-number">02</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-2" data-i18n="chapter2Title">Команды, Controller и LAN</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-2-1">
+            <h3 class="subsection-title"><span class="sub-number">2.1</span><span data-i18n="s21Title">Управление через чат</span></h3>
+            <div class="glass-card content-card">
+              <p data-i18n="chatPrefixText">Все команды отправляются обычным текстовым сообщением в чат и начинаются с восклицательного знака <code>!</code>. Русский и английский языки команд поддерживаются независимо от языка Minecraft. Голосовой чат и TTS не используются.</p>
+              <div class="command-examples">
+                <div class="command-row"><code>!построй дом</code><span data-i18n="cmdBuild">Построить дом</span></div>
+                <div class="command-row"><code>!build house</code><span data-i18n="cmdBuildEn">Та же команда на английском</span></div>
+                <div class="command-row"><code>!построй мост через реку</code><span data-i18n="cmdBridge">Построить мост через реку</span></div>
+                <div class="command-row"><code>!вырой яму 7×7</code><span data-i18n="cmdDig">Выкопать область указанного размера</span></div>
+                <div class="command-row"><code>!добудь 10 дуба</code><span data-i18n="cmdGather">Добыть ресурсы</span></div>
+                <div class="command-row"><code>!принеси мне меч</code><span data-i18n="cmdBring">Принести предмет</span></div>
+                <div class="command-row"><code>!поставь факелы</code><span data-i18n="cmdTorches">Поставить факелы</span></div>
+                <div class="command-row"><code>!копать вниз</code><span data-i18n="cmdDigDown">Копать вниз</span></div>
+                <div class="command-row"><code>!следуй за мной</code><span data-i18n="cmdFollow">Следовать за игроком</span></div>
+                <div class="command-row"><code>!защищай</code><span data-i18n="cmdDefend">Защищать игрока</span></div>
+                <div class="command-row"><code>!атакуй зомби</code><span data-i18n="cmdAttack">Атаковать указанную сущность</span></div>
+                <div class="command-row"><code>!возьми в руку меч</code><span data-i18n="cmdHold">Взять предмет в руку</span></div>
+                <div class="command-row"><code>!скрафти шестерню Create</code><span data-i18n="cmdCraft">Создать предмет из Create</span></div>
+                <div class="command-row"><code>!скрафти себе верстак</code><span data-i18n="cmdWorkbench">Самостоятельно создать верстак</span></div>
+                <div class="command-row"><code>!сходи в шахту накопай 32 редстоун-пыли</code><span data-i18n="cmdMine">Спуститься в шахту и добыть заданное количество</span></div>
+                <div class="command-row"><code>!собери мне дирижабль</code><span data-i18n="cmdAirship">Собрать корпус дирижабля</span></div>
+              </div>
+              <div class="two-note-grid">
+                <div class="mini-note"><strong data-i18n="autocompleteTitle">Автодополнение</strong><p data-i18n="autocompleteText">При вводе <code>!</code> появляются подсказки, как у ванильных команд. Список не ограничивает понимание помощника.</p></div>
+                <div class="mini-note"><strong data-i18n="languageTitle">Язык команд</strong><p data-i18n="languageText">Подсказки отображаются на языке Minecraft, но команды на русском и английском работают всегда.</p></div>
+              </div>
+              <div class="command-pills"><code>построй</code><code>выкопай</code><code>принеси</code><code>добудь</code><code>следуй</code><code>защищай</code><code>атакуй</code><code>скрафти</code><code>сходи в шахту</code><code>собери</code></div>
+              <div class="control-commands"><span><code>!стоп</code><small data-i18n="stopDesc">Остановить текущую задачу</small></span><span><code>!отмени</code><small data-i18n="cancelDesc">Отменить действие</small></span><span><code>!продолжай</code><small data-i18n="continueDesc">Продолжить работу</small></span></div>
+              <p class="subtle-caption" data-i18n="contextNote">Cortex учитывает контекст команды. Если задача сформулирована неясно, помощник попросит уточнение.</p>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-2-2">
+            <h3 class="subsection-title"><span class="sub-number">2.2</span><span data-i18n="s22Title">Все действия Controller</span></h3>
+            <div class="controller-list">
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⌖</span><div><h4 data-i18n="selectAreaTitle">Выбор области — ПКМ по блокам</h4><p data-i18n="selectAreaText">Если задача требует места или границ (например, дом, мост, стена, яма или туннель), возьми Controller в руку. ПКМ по первому блоку задаёт начало, ПКМ по второму — конец. Между точками отображается выделение области.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⇧</span><div><h4 data-i18n="takeChestTitle">Забрать ресурсы — Shift + ПКМ по сундуку</h4><p data-i18n="takeChestText">Cortex AI подойдёт к сундуку, возьмёт нужные для задачи предметы и отправится выполнять команду. Действие работает с обеими версиями помощника.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⇩</span><div><h4 data-i18n="putChestTitle">Выгрузить инвентарь — ПКМ по сундуку</h4><p data-i18n="putChestText">При обычном ПКМ сундук не открывается: помощник складывает в него все предметы из своего инвентаря.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">🥚</span><div><h4 data-i18n="despawnTitle">Убрать помощника в яйцо — Shift + ПКМ по нему</h4><p data-i18n="despawnText">Помощник исчезает и оставляет своё яйцо призыва. Яйцо можно подобрать и использовать повторно.</p></div>
+              </article>
+              <article class="controller-action glass-card">
+                <span class="action-symbol">⚔</span><div><h4 data-i18n="targetTitle">Выбрать цель атаки — удар Controller по сущности</h4><p data-i18n="targetText">Cortex AI начнёт защищать хозяина от выбранной сущности, только если в его инвентаре есть меч или топор; без оружия ничего не произойдёт. Cortex Almighty атакует сразу, оружие ему не требуется.</p></div>
+              </article>
+            </div>
+            <div class="callout info-callout"><span class="callout-icon">i</span><p data-i18n="controllerNoNeed">Для команд без координат Controller не нужен: например, «следуй», «защищай», «атакуй моба», «возьми в руку предмет», «принеси из сундука», «скрафти» или «сходи в шахту».</p></div>
+          </section>
+
+          <section class="subsection" id="guide-2-3">
+            <h3 class="subsection-title"><span class="sub-number">2.3</span><span data-i18n="s23Title">Игра по локальной сети (LAN)</span></h3>
+            <div class="glass-card content-card">
+              <div class="lan-limit"><span class="lan-big">1</span><div><strong data-i18n="oneNpcTitle">Один помощник на весь сервер</strong><p data-i18n="oneNpcText">В мире по локальной сети одновременно может быть создан только один помощник.</p></div></div>
+              <ul class="feature-list lan-list">
+                <li data-i18n="lanRule1">Управлять помощником может только игрок, который его создал. Команды остальных игроков игнорируются.</li>
+                <li data-i18n="lanRule2">Остальным участникам LAN не обязательно устанавливать Cortex.</li>
+                <li data-i18n="lanRule3">Для других игроков помощник выглядит как обычный Стив либо как загруженный скин; ник — Cortex, если он не был изменён в настройках.</li>
+              </ul>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 3 -->
+        <article class="chapter" id="chapter-3" data-chapter="3">
+          <header class="chapter-header">
+            <span class="chapter-number">03</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-3" data-i18n="chapter3Title">Create, чертежи и аддоны</h2></div>
+          </header>
+
+          <section class="subsection" id="guide-3-1">
+            <h3 class="subsection-title"><span class="sub-number">3.1</span><span data-i18n="s31Title">Строительство по чертежам Create (.nbt)</span></h3>
+            <div class="glass-card content-card blueprint-card">
+              <div class="blueprint-visual" aria-hidden="true"><div class="blueprint-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="blueprint-file">.NBT</div></div>
+              <div><p data-i18n="blueprintText">Cortex умеет строить по чертежам Create в формате <code>.nbt</code>. Он может размещать блоки чертежа, в том числе блоки установленных аддонов Create.</p><p data-i18n="blueprintMechanisms">По чертежам можно собирать подвижные механизмы: ворота, лифты, мельницы и дробилки. О ходе выполнения помощник сообщает в чат.</p>
+                <div class="callout info-callout"><span class="callout-icon">i</span><p data-i18n="schematicSourceNote">Готовые схемы для Create можно искать и брать в сообществе на <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod.com</a>. Перед использованием проверь формат схемы: для Cortex нужен файл <code>.nbt</code>, а также наличие необходимых модов и аддонов.</p></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-3-2">
+            <h3 class="subsection-title"><span class="sub-number">3.2</span><span data-i18n="s32Title">Совместимость с Create и аддонами</span></h3>
+            <div class="glass-card content-card">
+              <p data-i18n="addonsText">Помощник работает с базовым Create и его аддонами, включая Create: Aeronautics. Поддерживаемые предметы и блоки определяются по зарегистрированным в игре объектам, а не по заранее заданному списку.</p>
+              <div class="addon-capabilities">
+                <div><span>01</span><p data-i18n="addonFeature1">Получать предметы и блоки аддонов из сундуков; Cortex Almighty может брать их из пустоты.</p></div>
+                <div><span>02</span><p data-i18n="addonFeature2">Крафтить предметы и блоки аддонов по команде «скрафти…».</p></div>
+                <div><span>03</span><p data-i18n="addonFeature3">Использовать блоки аддонов при строительстве и в чертежах .nbt.</p></div>
+                <div><span>04</span><p data-i18n="addonFeature4">Собирать подвижные механизмы из блоков аддонов, например пропеллеры и дирижабли Aeronautics.</p></div>
+              </div>
+              <div class="callout warning-callout"><span class="callout-icon">!</span><p data-i18n="addonMissingNote">Если нужный аддон не установлен, команда с его предметом или блоком вернёт ошибку 403 и укажет, какой аддон требуется.</p></div>
+            </div>
+          </section>
+
+          <section class="subsection" id="guide-3-3">
+            <h3 class="subsection-title"><span class="sub-number">3.3</span><span data-i18n="s33Title">Сборка дирижаблей Create: Aeronautics</span></h3>
+            <div class="glass-card content-card">
+              <div class="airship-banner"><span class="airship-icon">✈</span><div><span class="recipe-kicker" data-i18n="addonExample">ПРИМЕР РАБОТЫ С АДДОНОМ</span><h4>Create: Aeronautics</h4></div></div>
+              <p data-i18n="airshipText">По команде «собери мне дирижабль» Cortex строит корпус из блоков аддона и склеивает блоки клеем. Cortex AI сначала сообщает, какие блоки и материалы нужны, затем берёт их из сундука через Controller или просит у хозяина. Cortex Almighty сразу использует нужные блоки.</p>
+              <div class="process-line">
+                <div><b>01</b><span data-i18n="airshipStep1">Подготовить блоки и материалы</span></div>
+                <div><b>02</b><span data-i18n="airshipStep2">Построить корпус</span></div>
+                <div><b>03</b><span data-i18n="airshipStep3">Склеить блоки</span></div>
+                <div><b>04</b><span data-i18n="airshipStep4">Игрок собирает физический объект инструментом аддона</span></div>
+              </div>
+              <div class="callout warning-callout"><span class="callout-icon">!</span><p data-i18n="physicsNote">Cortex не создаёт физический объект и не запускает дирижабль. Он только строит и склеивает корпус. После этого игрок сам превращает конструкцию в физический объект инструментом Aeronautics. Помощник проверяет сборку корпуса, но не гарантирует, что конструкция полетит.</p></div>
+              <p class="quote-line" data-i18n="airshipQuote">«Корпус собран и склеен. Чтобы он полетел, собери его в физический объект сам — я этого не делаю».</p>
+            </div>
+          </section>
+        </article>
+
+        <!-- CHAPTER 4 -->
+        <article class="chapter" id="chapter-4" data-chapter="4">
+          <header class="chapter-header">
+            <span class="chapter-number">04</span>
+            <div><p class="eyebrow" data-i18n="chapterEyebrow">ГЛАВА</p><h2 class="chapter-title" id="chapter-title-4" data-i18n="chapter4Title">Решение проблем и коды ошибок</h2></div>
+          </header>
+          <div class="error-intro glass-card">
+            <p data-i18n="errorIntro">Ошибки Cortex выводятся в чат в формате <code>[Cortex] Ошибка 1XX: текст</code> с понятным сообщением на языке Minecraft. Они не должны приводить к вылету игры или остановке мода: после сообщения помощник ожидает следующую команду.</p>
+            <div class="error-legend"><span><b>1XX</b><small data-i18n="legendApi">API</small></span><span><b>2XX</b><small data-i18n="legendCommands">Команды и действия</small></span><span><b>3XX</b><small data-i18n="legendNpc">Помощник и LAN</small></span><span><b>4XX</b><small data-i18n="legendCreate">Create и чертежи</small></span></div>
+          </div>
+
+          <section class="subsection error-group" id="guide-4-1">
+            <h3 class="subsection-title"><span class="sub-number">4.1</span><span data-i18n="s41Title">Ошибки API — 1XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">101</span><span class="error-name" data-i18n="e101Name">API-ключ не введён</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e101Cause">В настройках Cortex нет API-ключа. Помощнику нечем авторизоваться у сервиса.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e101Fix1">Открой настройки через шестерёнку в главном меню Minecraft рядом с «Одиночная игра».</li><li data-i18n="e101Fix2">Создай ключ в GroqCloud или Google AI Studio.</li><li data-i18n="e101Fix3">Вставь ключ в поле API-ключа и сохрани настройки.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">102</span><span class="error-name" data-i18n="e102Name">API-ключ недействителен</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e102Cause">Сервис отклонил переданный ключ: он может быть скопирован с ошибкой, отозван или относиться к другому сервису.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e102Fix1">Проверь, что скопировал ключ целиком, без пробелов в начале и конце.</li><li data-i18n="e102Fix2">Убедись, что ключ создан у того провайдера, для которого выбрана модель.</li><li data-i18n="e102Fix3">При необходимости создай новый ключ и замени старый в настройках Cortex.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">103</span><span class="error-name" data-i18n="e103Name">Превышен лимит запросов API</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e103Cause">Провайдер временно не принимает новые запросы из-за лимита частоты или количества обращений.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e103Fix1">Сделай паузу и повтори команду позже.</li><li data-i18n="e103Fix2">Проверь ограничения и состояние лимитов в панели выбранного провайдера.</li><li data-i18n="e103Fix3">При необходимости используй другой доступный ключ или модель, разрешённую для этого сервиса.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">104</span><span class="error-name" data-i18n="e104Name">Не удалось подключиться к сервису</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e104Cause">Нет подключения к интернету или API-сервис временно недоступен.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e104Fix1">Проверь подключение к интернету.</li><li data-i18n="e104Fix2">Убедись, что адрес сервиса доступен и у провайдера нет сбоя.</li><li data-i18n="e104Fix3">Повтори команду после восстановления соединения.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">105</span><span class="error-name" data-i18n="e105Name">Модель недоступна для этого ключа</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e105Cause">Выбранная модель не доступна для текущего API-ключа или провайдера.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e105Fix1">Открой настройки Cortex через шестерёнку.</li><li data-i18n="e105Fix2">Выбери модель, доступную для текущего ключа и сервиса.</li><li data-i18n="e105Fix3">Если список моделей недоступен, проверь название и доступность модели в панели провайдера.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">106</span><span class="error-name" data-i18n="e106Name">Лимит токенов исчерпан — 100%</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e106Cause">Расход API-ключа достиг 100% доступного лимита.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e106Fix1">Проверь расход и ограничения в панели провайдера.</li><li data-i18n="e106Fix2">Дождись обновления лимита либо используй другой действующий API-ключ.</li><li data-i18n="e106Fix3">При доступности выбери более лёгкую модель в настройках Cortex.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-2">
+            <h3 class="subsection-title"><span class="sub-number">4.2</span><span data-i18n="s42Title">Ошибки команд и ресурсов — 2XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">201</span><span class="error-name" data-i18n="e201Name">Команда непонятна</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e201Cause">Помощник не смог определить, какое действие требуется выполнить.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e201Fix1">Переформулируй команду, начав её с <code>!</code>.</li><li data-i18n="e201Fix2">Назови конкретное действие, объект и нужное количество или место.</li><li data-i18n="e201Fix3">Ответь на уточняющий вопрос помощника, если он его задал.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">202</span><span class="error-name" data-i18n="e202Name">Для задачи нужен Controller</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e202Cause">Команда требует выбрать место или границы, но Controller не находится в руке игрока.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e202Fix1">Возьми Controller в активную руку.</li><li data-i18n="e202Fix2">ПКМ по первому блоку, чтобы отметить начало области.</li><li data-i18n="e202Fix3">ПКМ по второму блоку, чтобы отметить конец области.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">203</span><span class="error-name" data-i18n="e203Name">Отмечено не две точки</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e203Cause">Для выбора области требуется ровно две точки, но отмечено меньше или больше.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e203Fix1">Начни выбор области заново.</li><li data-i18n="e203Fix2">Отметь ПКМ по блоку первую точку — начало.</li><li data-i18n="e203Fix3">Отметь ПКМ по блоку вторую точку — конец. Не добавляй третью точку.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">204</span><span class="error-name" data-i18n="e204Name">Область слишком большая</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e204Cause">Выбранная область превышает установленный лимит количества блоков.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e204Fix1">Уменьши размеры выделенной области.</li><li data-i18n="e204Fix2">Раздели большую постройку на несколько меньших задач.</li><li data-i18n="e204Fix3">Снова отметь начало и конец Controller. Точное значение лимита в описании мода не указано.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">205</span><span class="error-name" data-i18n="e205Name">Нет подходящего инструмента или предмета</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e205Cause">Для выполнения действия помощнику не хватает подходящего инструмента или предмета.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e205Fix1">Посмотри, какой инструмент или предмет требует текущая задача.</li><li data-i18n="e205Fix2">Передай подходящий предмет помощнику или положи его в доступный сундук.</li><li data-i18n="e205Fix3">Для атаки Cortex AI проверь, что у него в инвентаре есть меч или топор.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">206</span><span class="error-name" data-i18n="e206Name">Не хватает материалов</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e206Cause">Cortex AI не располагает всеми ресурсами, необходимыми для задачи. Помощник должен сообщить, каких предметов и в каком количестве не хватает.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e206Fix1">Прочитай сообщение Cortex и выпиши названия предметов и количество.</li><li data-i18n="e206Fix2">Положи недостающие ресурсы в сундук рядом с помощником.</li><li data-i18n="e206Fix3">Возьми Controller и используй Shift + ПКМ по сундуку, чтобы помощник забрал нужные предметы.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">207</span><span class="error-name" data-i18n="e207Name">Поблизости нет сундука или верстака</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e207Cause">Для получения ресурсов или крафта не найден подходящий сундук либо верстак поблизости.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e207Fix1">Для передачи ресурсов поставь рядом сундук с нужными предметами.</li><li data-i18n="e207Fix2">Для крафта поставь поблизости верстак.</li><li data-i18n="e207Fix3">Если верстака нет, Cortex AI может сделать его самостоятельно при наличии материалов.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">208</span><span class="error-name" data-i18n="e208Name">Другая задача уже выполняется</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e208Cause">Помощник уже занят выполнением другой задачи.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e208Fix1">Дождись завершения текущей задачи и затем отправь новую команду.</li><li data-i18n="e208Fix2">Чтобы остановить текущую работу, отправь <code>!стоп</code>.</li><li data-i18n="e208Fix3">После остановки или завершения повтори нужную команду.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-3">
+            <h3 class="subsection-title"><span class="sub-number">4.3</span><span data-i18n="s43Title">Ошибки помощника и LAN — 3XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">301</span><span class="error-name" data-i18n="e301Name">Помощник уже создан на сервере</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e301Cause">На сервере уже есть помощник. По правилам LAN допускается только один помощник на весь сервер.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e301Fix1">Найди уже созданного помощника в мире.</li><li data-i18n="e301Fix2">Используй его вместо создания второго.</li><li data-i18n="e301Fix3">При необходимости убери текущего помощника в яйцо через Shift + ПКМ Controller по нему.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">302</span><span class="error-name" data-i18n="e302Name">Управлять может только создатель</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e302Cause">Команду отправил игрок, который не создавал помощника.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e302Fix1">Отправляй команды с аккаунта игрока, который создал помощника.</li><li data-i18n="e302Fix2">Другим участникам LAN нужно попросить владельца помощника управлять им.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">303</span><span class="error-name" data-i18n="e303Name">Spawn plate не привязана</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e303Cause">Плита не запомнила помощника, поэтому не может использоваться для его возрождения.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e303Fix1">Возьми Spawn plate в руку.</li><li data-i18n="e303Fix2">Нажми ПКМ по нужному Cortex AI, чтобы привязать плиту.</li><li data-i18n="e303Fix3">Поставь плиту в удобное место и дождись сообщения в чате.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">304</span><span class="error-name" data-i18n="e304Name">Помощник не может возродиться</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e304Cause">Привязанная Spawn plate сломана или не установлена в мире.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e304Fix1">Проверь, что Spawn plate существует и установлена в мире.</li><li data-i18n="e304Fix2">Если плита сломана или потеряна, создай и установи новую.</li><li data-i18n="e304Fix3">Снова привяжи Spawn plate к Cortex AI: возьми её в руку и нажми ПКМ по помощнику.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">305</span><span class="error-name" data-i18n="e305Name">Неверный формат файла скина</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e305Cause">Файл не является PNG или имеет неподдерживаемый размер.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e305Fix1">Подготовь файл скина в формате PNG.</li><li data-i18n="e305Fix2">Проверь, что размер изображения поддерживается Minecraft и модом. Точные размеры в описании мода не заданы.</li><li data-i18n="e305Fix3">Загрузи исправленный файл через настройки Cortex в главном меню.</li></ol></div></details>
+            </div>
+          </section>
+
+          <section class="subsection error-group" id="guide-4-4">
+            <h3 class="subsection-title"><span class="sub-number">4.4</span><span data-i18n="s44Title">Ошибки Create и чертежей — 4XX</span></h3>
+            <div class="error-list">
+              <details class="error-card glass-card"><summary><span class="error-code">401</span><span class="error-name" data-i18n="e401Name">Чертёж Create не найден или повреждён</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e401Cause">Файл чертежа Create в формате <code>.nbt</code> отсутствует или повреждён.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e401Fix1">Проверь, что нужный файл .nbt существует и доступен в игре.</li><li data-i18n="e401Fix2">Если файл повреждён, создай или экспортируй чертёж Create заново.</li><li data-i18n="e401Fix3">Повтори команду с исправленным чертежом.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">402</span><span class="error-name" data-i18n="e402Name">Механизм Create не запустился</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e402Cause">Механизм не запустился. Возможные причины: не хватает клея, отсутствует вращение или возникла перегрузка.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e402Fix1">Проверь соединения и убедись, что необходимые блоки конструкции склеены.</li><li data-i18n="e402Fix2">Проверь источник и наличие вращения в механизме.</li><li data-i18n="e402Fix3">Проверь механизм на перегрузку и устрани её, если она есть.</li><li data-i18n="e402Fix4">После исправлений повторно проверь запуск механизма.</li></ol></div></details>
+              <details class="error-card glass-card"><summary><span class="error-code">403</span><span class="error-name" data-i18n="e403Name">Аддон не установлен</span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="error-body"><p><b data-i18n="causeLabel">Причина:</b> <span data-i18n="e403Cause">Команда использует предмет или блок аддона Create, который не установлен у игрока. В сообщении указывается необходимый аддон.</span></p><b data-i18n="fixLabel">Как исправить:</b><ol><li data-i18n="e403Fix1">Прочитай сообщение Cortex и определи, какой именно аддон требуется.</li><li data-i18n="e403Fix2">Установи этот аддон в используемую сборку Minecraft и проверь совместимость с NeoForge 1.21.1.</li><li data-i18n="e403Fix3">Перезапусти игру с установленным аддоном и повтори команду.</li></ol></div></details>
+            </div>
+          </section>
+          <p class="subtle-caption source-limit-note" data-i18n="limitsNote">Примечание: в описании мода не указаны числовой лимит блоков для ошибки 204 и точные размеры PNG-скина для ошибки 305. Здесь не подставлены неподтверждённые значения.</p>
+        </article>
+
+        <section class="about-card glass-card guide-about" id="about-guide">
+          <div class="about-heading">
+            <span class="about-symbol">C</span>
+            <div><p class="eyebrow" data-i18n="aboutEyebrow">О ПРОЕКТЕ</p><h2>Cortex</h2></div>
+          </div>
+          <p class="about-copy" data-i18n="aboutText">Cortex — ИИ-помощник для Minecraft на NeoForge 1.21.1. Он принимает письменные команды через чат, помогает строить, добывать ресурсы, крафтить предметы, работать с чертежами Create и взаимодействовать с аддонами. В моде есть два помощника: ресурсозависимый Cortex AI для выживания и Cortex Almighty для творческого режима.</p>
+          <div class="feature-chips"><span data-i18n="featureChat">Команды через чат</span><span data-i18n="featureBuild">Строительство</span><span data-i18n="featureCreate">Create и аддоны</span><span data-i18n="featureLan">Локальная сеть</span></div>
+          <div class="footer-links">
+            <a href="https://console.groq.com/keys" target="_blank" rel="noopener noreferrer">GroqCloud API Keys <span>↗</span></a>
+            <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio API Keys <span>↗</span></a>
+            <a href="https://createmod.com/ru/" target="_blank" rel="noopener noreferrer">CreateMod <span>↗</span></a>
+            <a href="https://github.com/toxicworn/Cortex-Minecraft-mod" target="_blank" rel="noopener noreferrer" data-i18n="githubLink">Скачать мод на GitHub <span>↗</span></a>
+            <a href="https://dalink.to/toxicworn" target="_blank" rel="noopener noreferrer" data-i18n="supportLink">Поддержать разработчика <span>↗</span></a>
+            <a href="mailto:dev.skyshield@gmail.com?subject=Cortex%20mod%3A%20suggestion%20or%20issue&body=Hello%2C%20Cortex%20mod%20developer%2C%0D%0A%0D%0AI%20have%20a%20suggestion%20/%20issue%3A%0D%0A%0D%0A" data-i18n="issueLink">Сообщить о проблеме / предложить идею <span>↗</span></a>
+          </div>
+        </section>
+      </section>
+      <!-- TAB 3: PRIVACY POLICY -->
+      <section role="tabpanel" tabindex="0" class="tab-panel" id="panel-privacy" data-panel="privacy" aria-labelledby="tab-privacy" hidden>
+<div class="policy" lang="ru" data-policy="ru">
+<div class="page-intro"><h1>Политика конфиденциальности</h1><p class="lead">CortexLog: что записывает мод, где хранятся данные и как их удалить.</p></div>
+<section class="content-card glass-card">
+<p><strong>Версия Политики:</strong> 1.1</p>
+<p><strong>Дата вступления в силу:</strong> 16:00, 23.12.2026</p>
+<p><strong>Оператор (разработчик):</strong> toxicworn</p>
+<p><strong>Сайт проекта:</strong> <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">toxicworn.github.io/site</a></p>
+<p><strong>Контакт по вопросам обработки данных:</strong> dev.skyshield@gmail.com</p>
+</section>
+<section class="content-card glass-card">
+<h2>1. Общие положения</h2>
+<p>1.1. Настоящая Политика конфиденциальности (далее — «Политика») определяет порядок сбора, записи, хранения, использования и передачи данных при использовании мода Cortex для Minecraft (далее — «Мод») и его встроенной подсистемы диагностики CortexLog (далее — «CortexLog», «Подсистема»), а также права лица, установившего и использующего Мод (далее — «Пользователь»).</p>
+<p>1.2. CortexLog является встроенной подсистемой Мода. Отдельная установка Подсистемы не требуется: она входит в состав Мода и функционирует автоматически при каждом запуске Minecraft с установленным Модом.</p>
+<p>1.3. Назначение Подсистемы — фиксация последовательности операций Мода в целях восстановления хода событий, установления причин ошибок и их последующего устранения.</p>
+<p>1.4. Установка и использование Мода означают согласие Пользователя с условиями настоящей Политики. Порядок получения согласия определён разделом 2. При несогласии с условиями Политики Пользователь обязан воздержаться от использования Мода либо удалить его.</p>
+<p>1.5. Настоящая редакция Политики применяется к встроенной Подсистеме и заменяет предыдущие редакции, регулировавшие работу CortexLog в качестве отдельного распространяемого компонента.</p>
+</section>
+<section class="content-card glass-card">
+<h2>2. Согласие Пользователя и проверка версии Политики</h2>
+<p>2.1. При первом запуске Мода Пользователю отображается текст настоящей Политики и обязательный флажок согласия. До установки флажка продолжение запуска игры невозможно.</p>
+<p>2.2. Согласие, данное в порядке пункта 2.1, распространяется на диагностическую запись в течение всех последующих сеансов использования Мода. Отдельное подтверждение начала записи при каждом запуске не запрашивается.</p>
+<p>2.3. При последующих запусках Мод осуществляет проверку актуальной версии Политики на сайте <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">toxicworn.github.io/site</a>.</p>
+<p>2.4. Если опубликованная версия Политики отличается от версии, с которой Пользователь ранее согласился, Пользователю отображается уведомление об изменении и предложение ознакомиться с новой редакцией. Продолжение запуска игры возможно только после повторного согласия с новой редакцией.</p>
+<p>2.5. Если сайт недоступен (отсутствие сетевого соединения, истечение времени ожидания, ошибка ответа), проверка версии считается невыполненной. В этом случае запуск игры разрешается с отображением предупреждения о невозможности проверки актуальности Политики. Блокировка запуска по причине недоступности сайта не производится; до момента успешной проверки применяется редакция Политики, с которой Пользователь согласился ранее.</p>
+<p>2.6. Проверка версии ограничивается запросом сведений о номере опубликованной редакции и не сопровождается передачей журналов, отчётов или их содержимого. Обращение к сайту осуществляется по защищённому протоколу передачи данных; хостинг сайта может обрабатывать стандартные сетевые данные (в частности, сетевой адрес устройства) в объёме, необходимом для выдачи ответа.</p>
+<p>2.7. Отзыв согласия осуществляется путём прекращения использования Мода и его удаления. Отзыв согласия не влечёт автоматического удаления ранее созданных локальных файлов; их удаление производится в порядке раздела 9.</p>
+</section>
+<section class="content-card glass-card">
+<h2>3. Начало диагностической записи и цели обработки</h2>
+<p>3.1. Диагностическая запись инициируется автоматически на этапе запуска Minecraft с установленным Модом, <strong>до входа в игровой мир или подключения к серверу</strong>. В журнал могут фиксироваться события начальных этапов загрузки, в том числе сбои при инициализации Мода.</p>
+<p>3.2. Запись включена по умолчанию. Переключатель, позволяющий отключить запись через интерфейс Мода, не предусмотрен.</p>
+<p>3.3. Обработка данных осуществляется в следующих целях: установление этапа возникновения ошибки; определение операций, предшествовавших ей; идентификация сервиса, к которому обращался Мод; измерение времени получения ответа; воспроизведение и устранение дефектов.</p>
+<p>3.4. Команда экспорта не инициирует запись. Она формирует отчёт из ранее созданных диагностических файлов.</p>
+</section>
+<section class="content-card glass-card">
+<h2>4. Состав фиксируемых данных</h2>
+<p>4.1. В журнал включаются следующие категории данных:</p>
+<table class="policy-table"><tbody><tr><th scope="row"><strong>Запуск и функционирование игры</strong></th><td>Этапы запуска, открытие интерфейсных экранов, вход в игровой мир и выход из него.</td></tr><tr><th scope="row"><strong>Операции Мода</strong></th><td>Последовательность выполняемых операций, их результаты, сведения об ошибках.</td></tr><tr><th scope="row"><strong>Чат и ответы Cortex</strong></th><td>Все сообщения, отправляемые Пользователем в игровой чат, включая личные (приватные) сообщения, а также текст ответов Cortex.</td></tr><tr><th scope="row"><strong>Взаимодействие с поставщиком искусственного интеллекта</strong></th><td>Наименование выбранного поставщика, модель, количество запросов, время отклика поставщика.</td></tr><tr><th scope="row"><strong>Остаток лимита</strong></th><td>Значение локального счётчика бюджета, задаваемого Пользователем в настройках Мода, выраженное в процентах. Показатель не отражает фактический баланс, квоту или лимит у поставщика искусственного интеллекта.</td></tr><tr><th scope="row"><strong>Сетевые обращения Мода</strong></th><td>Только домены и пути запросов, к которым обращается Мод.</td></tr><tr><th scope="row"><strong>Файловые операции</strong></th><td>Только имена и пути файлов, считываемых или записываемых Модом. Содержимое файлов, не создаваемых Модом, в журнал не включается.</td></tr></tbody></table>
+<p>4.2. Ключи доступа к программному интерфейсу, пароли и токены доступа в журнал CortexLog не записываются.</p>
+<p>4.3. Пользователь уведомлён, что диагностические данные могут содержать персональные и иные сведения конфиденциального характера, несмотря на исключения, установленные пунктом 4.2. В частности, в пути к файлу может отображаться имя учётной записи операционной системы, в адресе обращения — адрес частного сервера, в тексте чата — сведения, сообщённые Пользователем самостоятельно, в том числе в личной переписке.</p>
+</section>
+<section class="content-card glass-card">
+<h2>5. Что не записывается и отсутствие отслеживания</h2>
+<p>5.1. Подсистема не осуществляет запись: ключей доступа к программному интерфейсу, паролей, токенов доступа и иных аутентификационных данных; платёжных реквизитов; фактического баланса или квоты у поставщика искусственного интеллекта; содержимого файлов, не создаваемых Модом.</p>
+<p>5.2. Мод и Подсистема не используют файлы куки, средства отслеживания, счётчики посещаемости, рекламные идентификаторы, системы аналитики и телеметрии. Профилирование Пользователя, оценка его поведения и передача данных рекламным или аналитическим сервисам не осуществляются.</p>
+<p>5.3. Автоматическая передача журналов и отчётов не производится — ни Оператору, ни третьим лицам. Мод не содержит функций сетевой отправки диагностических данных. Единственный способ передачи отчёта — его направление самим Пользователем на адрес электронной почты Оператора: <strong>dev.skyshield@gmail.com</strong>.</p>
+<p>5.4. Единственным сетевым обращением, инициируемым самим Модом помимо пользовательских функций, является проверка версии Политики в порядке раздела 2. Обращения к поставщику искусственного интеллекта регулируются разделом 8.</p>
+</section>
+<section class="content-card glass-card">
+<h2>6. Состав отчёта, формируемого командой <code>/cortexlog export</code></h2>
+<p>6.1. Команда <code>/cortexlog export</code> формирует диагностический отчёт, включающий:</p>
+<ul><li>журналы CortexLog;</li><li>файл журнала игры <code>latest.log</code>, если он доступен;</li><li>последний доступный отчёт игры о сбое.</li></ul>
+<p>6.2. Отчёт сохраняется исключительно на локальный диск Пользователя в каталоге <code>CortexLogs/reports/</code>, расположенном в подкаталоге <code>CortexLogs</code> рабочей директории игры. Передача сформированного отчёта по сети командой экспорта не производится.</p>
+<p>6.3. Файл <code>latest.log</code> и отчёт о сбое создаются игрой, а не CortexLog. Вследствие этого экспортируемый отчёт может содержать сведения, выходящие за пределы собственного журнала Подсистемы: данные о сторонних модах, версии игры и системы, имена игроков, адреса серверов, сообщения чата и локальные пути к файлам. Исключения, установленные пунктами 4.2 и 5.1, распространяются на журнал CortexLog и не гарантируются в отношении сторонних файлов, включаемых в отчёт. Последний доступный отчёт о сбое может относиться к предыдущему запуску игры либо к проблеме, не связанной с Модом.</p>
+<p>6.4. До направления отчёта по электронной почте либо иным способом Пользователю надлежит открыть отчёт и проверить содержимое всех включённых в него файлов. Если для целей диагностики достаточно отдельного фрагмента, рекомендуется направлять только этот фрагмент.</p>
+<p>6.5. Не допускается публикация и передача отчётов, содержащих пароли, ключи доступа к программному интерфейсу, токены доступа, частные адреса, а также переписку, разглашение которой Пользователь не намерен допускать. Ответственность за состав передаваемых Пользователем сведений несёт Пользователь.</p>
+<p>6.6. Пользователь самостоятельно и по собственному усмотрению определяет состав направляемых Оператору сведений. Оператор не осуществляет предварительную проверку, фильтрацию, редактирование или модерацию содержимого отчёта и не имеет технической возможности влиять на его состав до момента направления.</p>
+<p>6.7. Направляя отчёт, Пользователь подтверждает, что ознакомился с его содержимым, что раскрытие содержащихся в нём сведений осуществляется им добровольно и осознанно, а также что он обладает всеми необходимыми правами и согласиями третьих лиц (в том числе участников переписки, владельцев серверов и иных лиц), чьи данные могут содержаться в отчёте. Ответственность за отсутствие таких прав и согласий несёт исключительно Пользователь.</p>
+</section>
+<section class="content-card glass-card">
+<h2>7. Хранение данных и доступ третьих лиц</h2>
+<p>7.1. <strong>Хранение журналов.</strong> Журналы CortexLog сохраняются в каталоге <code>CortexLogs</code>, расположенном в рабочей директории игры (каталог игры, указанный в настройках программы запуска). Обработка осуществляется локально на устройстве Пользователя.</p>
+<p>7.2. <strong>Хранение отчётов.</strong> Экспортированные отчёты сохраняются в каталоге <code>CortexLogs/reports/</code>.</p>
+<p>7.3. <strong>Автоматическая передача.</strong> CortexLog не осуществляет автоматическую отправку диагностических журналов и экспортированных отчётов. Команда <code>/cortexlog export</code> создаёт файл на локальном диске и не направляет его Оператору или иным лицам.</p>
+<p>7.4. <strong>Передача по инициативе Пользователя.</strong> Отчёт может быть передан исключительно самим Пользователем — путём приложения файла к письму на адрес электронной почты Оператора: <strong>dev.skyshield@gmail.com</strong>. Такая передача осуществляется добровольно и в целях выяснения причин ошибки, сбоя или некорректной работы Мода. С момента направления письма Оператор получает доступ к содержимому отчёта. Иных способов получения Оператором данных Пользователя не предусмотрено.</p>
+<p>7.5. При размещении отчёта в публичном репозитории, на форуме или в открытом канале его содержимое становится доступным неограниченному кругу лиц. Удаление локального файла не влечёт удаления ранее направленных по электронной почте или опубликованных копий.</p>
+<p>7.6. Оператор не имеет удалённого доступа к локальным журналам и отчётам Пользователя.</p>
+<p>7.7. Оператор не является инициатором передачи данных и не побуждает Пользователя к их направлению. Получение отчёта по электронной почте не порождает для Оператора обязанности проверять правомерность раскрытия сведений, полноту отчёта или наличие согласий третьих лиц.</p>
+<p>7.8. Ответственность за публикацию отчётов в открытых источниках, за передачу их третьим лицам, за выбор канала передачи и за последствия такого раскрытия несёт исключительно Пользователь.</p>
+</section>
+<section class="content-card glass-card">
+<h2>8. Разграничение диагностической записи и запросов к поставщику искусственного интеллекта</h2>
+<p>8.1. Диагностическая запись CortexLog и запросы Мода к поставщику искусственного интеллекта являются самостоятельными процессами.</p>
+<p>8.2. При использовании функций искусственного интеллекта Мод передаёт выбранному поставщику текст сообщения Пользователя и, если это предусмотрено используемой функцией, историю диалога или иной контекст. Такая передача осуществляется независимо от ведения диагностического журнала и независимо от выполнения команды экспорта.</p>
+<p>8.3. Данные, полученные поставщиком искусственного интеллекта, обрабатываются в соответствии с его условиями использования и политикой конфиденциальности. Оператор не контролирует такую обработку. Удаление журналов или прекращение их ведения не прекращает запросы Мода к поставщику.</p>
+</section>
+<section class="content-card glass-card">
+<h2>9. Управление записью и удаление данных</h2>
+<p>9.1. <strong>Настройки записи.</strong> Запись включается автоматически после установки Мода. Отключение записи через интерфейс Мода, в том числе отдельное отключение записи текста чата, не предусмотрено. Единственным способом полного прекращения записи является прекращение использования Мода и его удаление.</p>
+<p>9.2. <strong>Срок хранения журналов.</strong> Автоматическое удаление, ограничение по объёму и ротация файлов не применяются. Журналы и отчёты хранятся бессрочно, до их удаления Пользователем.</p>
+<p>9.3. <strong>Удаление локальных файлов.</strong> Для удаления данных надлежит закрыть игру и удалить каталог <code>CortexLogs</code> целиком либо отдельные содержащиеся в нём файлы, включая каталог <code>CortexLogs/reports/</code>. Удаление файлов при запущенной игре не прекращает запись: файлы создаются вновь в текущем сеансе.</p>
+<p>9.4. <strong>Отчёты, направленные Оператору.</strong> Доступ к отчётам, добровольно направленным Пользователем по электронной почте, имеет Оператор — toxicworn. Такие отчёты используются исключительно для выяснения причин сообщённой ошибки и хранятся до её устранения либо до получения требования об удалении. Требование направляется на тот же адрес: <strong>dev.skyshield@gmail.com</strong>.</p>
+</section>
+<section class="content-card glass-card">
+<h2>10. Безопасность</h2>
+<p>10.1. Основными мерами защиты являются локальное хранение данных, отсутствие автоматической передачи, исключение аутентификационных данных из журналов и использование защищённого соединения при проверке версии Политики.</p>
+<p>10.2. Локальные журналы и отчёты хранятся в незашифрованном виде. Их защита обеспечивается средствами операционной системы и режимом доступа к учётной записи Пользователя. Пользователь самостоятельно обеспечивает ограничение доступа к устройству и каталогу игры.</p>
+<p>10.3. Передача отчёта по инициативе Пользователя осуществляется выбранным им способом; Оператор не контролирует безопасность каналов, используемых Пользователем, и не несёт ответственности за разглашение сведений вследствие такой передачи.</p>
+<p>10.4. При выявлении обстоятельств, способных повлиять на состав или безопасность обрабатываемых данных, Оператор публикует уведомление на сайте проекта и, при необходимости, обновляет настоящую Политику в порядке раздела 2.</p>
+<p>10.5. Оператор не гарантирует бесперебойную работу Мода и Подсистемы, отсутствие ошибок, совместимость со сторонними модами, программами запуска и серверами, а также сохранность данных на устройстве Пользователя.</p>
+<p>10.6. Оператор не контролирует и не несёт ответственности за действия третьих лиц: почтовых сервисов, хостинга сайта, поставщиков искусственного интеллекта, владельцев серверов, разработчиков сторонних модов и иных сервисов, к которым обращается Пользователь.</p>
+<p>10.7. Пользователь самостоятельно обеспечивает резервное копирование игровых данных, защиту устройства и ограничение доступа к своей учётной записи и каталогу игры.</p>
+</section>
+<section class="content-card glass-card">
+<h2>11. Права Пользователя</h2>
+<p>11.1. Пользователь вправе получить доступ к своим данным путём непосредственного просмотра файлов в каталоге <code>CortexLogs</code>, поскольку они хранятся локально и в читаемом виде.</p>
+<p>11.2. Пользователь вправе удалить данные в порядке пункта 9.3. Исполнение такого удаления Оператором не требуется и технически невозможно.</p>
+<p>11.3. Пользователь вправе отозвать согласие на обработку, прекратив использование Мода. Ввиду отсутствия переключателя записи отзыв согласия в отношении отдельных категорий данных, включая текст чата, не предусмотрен.</p>
+<p>11.4. В отношении отчётов, направленных Пользователем по электронной почте, Пользователь вправе запросить сведения об их составе, потребовать их уточнения или удаления, а также отозвать согласие на их дальнейшее хранение. Обращение направляется на адрес: <strong>dev.skyshield@gmail.com</strong>. Обращения рассматриваются в разумный срок.</p>
+<p>11.5. Пользователь вправе обратиться с жалобой в уполномоченный орган по защите прав субъектов персональных данных в порядке, установленном применимым законодательством.</p>
+<p>11.6. Под разумным сроком, указанным в пункте 11.4, понимается срок, не превышающий <strong>30 (тридцати) рабочих дней</strong> со дня получения обращения. Течение срока начинается со дня, следующего за днём поступления письма на адрес Оператора. Выходные и нерабочие праздничные дни в срок не засчитываются.</p>
+<p>11.7. Оператор вправе однократно продлить срок рассмотрения на дополнительные 30 (тридцать) рабочих дней, если обращение требует дополнительной проверки, запроса сведений у заявителя или технической экспертизы, уведомив об этом заявителя в пределах первоначального срока.</p>
+<p>11.8. Обращение считается полученным надлежащим образом только при его направлении на адрес электронной почты Оператора, указанный в настоящей Политике. Обращения, направленные через иные каналы (мессенджеры, социальные сети, форумы, комментарии, игровые чаты), не подлежат рассмотрению в порядке настоящего раздела, и срок их рассмотрения не исчисляется.</p>
+<p>11.9. Оператор вправе оставить обращение без рассмотрения по существу, если: заявителя невозможно соотнести с отчётом, ранее направленным Оператору; обращение не касается данных, обрабатываемых Оператором; требование относится к локальным файлам, удаление которых осуществляется Пользователем самостоятельно (пункты 9.3, 11.2); обращение является повторно направленным по уже разрешённому вопросу либо носит явно злоупотребительный характер. Оставление обращения без рассмотрения допускается в пределах, установленных применимым законодательством, с уведомлением заявителя о причинах.</p>
+<p>11.10. Ответ направляется на адрес, с которого поступило обращение. Оператор не несёт ответственности за неполучение или несвоевременное получение ответа по причинам на стороне заявителя, включая фильтрацию нежелательной почты, переполнение почтового ящика, блокировку отправителя или указание недостоверного адреса.</p>
+<p>11.11. Рассмотрение обращения не влечёт обязанности Оператора по устранению технической неисправности, выпуску обновления или предоставлению индивидуальной технической поддержки.</p>
+</section>
+<section class="content-card glass-card">
+<h2>12. Данные несовершеннолетних</h2>
+<p>12.1. Мод не предназначен для самостоятельного использования лицами, не достигшими возраста, с которого применимое законодательство допускает самостоятельное предоставление согласия на обработку персональных данных. Такое использование допускается с согласия родителя или законного представителя.</p>
+<p>12.2. Оператор не осуществляет целенаправленный сбор данных несовершеннолетних и не производит проверку возраста Пользователя.</p>
+<p>12.3. Родителю или законному представителю рекомендуется учитывать, что в журнал включается весь текст игрового чата, включая личные сообщения, и ознакомиться с разделами 4 и 6 до предоставления согласия.</p>
+<p>12.4. Родитель или законный представитель вправе удалить локальные файлы в порядке пункта 9.3, а также направить обращение об удалении ранее переданных Оператору отчётов по адресу: <strong>dev.skyshield@gmail.com</strong>.</p>
+</section>
+<section class="content-card glass-card">
+<h2>13. Заключительные положения</h2>
+<p>13.1. Актуальная редакция Политики публикуется на <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">сайте проекта</a>.</p>
+<p>13.2. Оператор вправе вносить изменения в настоящую Политику. Изменения подлежат обязательному отражению при корректировке состава фиксируемых данных, порядка их передачи или способа включения записи. Новая редакция вступает в силу с момента её опубликования; порядок уведомления и повторного согласия определён разделом 2.</p>
+<p>13.3. Обращения по вопросам обработки данных CortexLog и содержания диагностических отчётов, а также сами отчёты для выяснения причин ошибок направляются по электронной почте: <strong>dev.skyshield@gmail.com</strong>.</p>
+<p>13.4. Положения раздела 14 применяются в максимальной степени, допускаемой применимым законодательством, и являются существенным условием использования Мода. Установка Мода и установка флажка согласия в порядке пункта 2.1 означают принятие Пользователем условий раздела 14 в полном объёме.</p>
+</section>
+<section class="content-card glass-card">
+<h2>14. Ограничение ответственности</h2>
+<p>14.1. Мод и Подсистема предоставляются на условиях «как есть» и «как доступно», без каких-либо явных или подразумеваемых гарантий, включая гарантии пригодности для конкретных целей Пользователя, точности диагностических данных, полноты журналов и отсутствия ошибок.</p>
+<p>14.2. Установка и использование Мода осуществляются Пользователем добровольно и на его собственный риск. Пользователь самостоятельно оценивает применимость Мода к своей конфигурации игры и последствия его использования.</p>
+<p>14.3. В максимальной степени, допускаемой применимым законодательством, Оператор не несёт ответственности за любые прямые или косвенные убытки, упущенную выгоду, утрату или повреждение данных, миров и сохранений, сбои игры, блокировку учётных записей или доступов на серверах, а также за иные неблагоприятные последствия, возникшие в связи с использованием Мода либо невозможностью его использования.</p>
+<p>14.4. Оператор ни при каких обстоятельствах не несёт ответственности за действия, решения и бездействие Пользователя, в том числе за: добровольное направление отчёта Оператору или третьим лицам; публикацию отчёта в открытых источниках; разглашение собственных персональных данных либо данных третьих лиц; содержание сообщений, отправленных Пользователем в игровой чат и зафиксированных в журнале; нарушение прав третьих лиц, правил серверов, условий использования площадок и требований законодательства.</p>
+<p>14.5. Оператор не является автором, инициатором или распространителем сообщений Пользователя. Фиксация сообщения в журнале не означает его одобрения, проверки, публичного размещения или передачи Оператором.</p>
+<p>14.6. Оператор не несёт ответственности за достоверность, полноту, актуальность и правомерность сведений, добровольно направленных Пользователем. Такие сведения предоставляются Пользователем под его исключительную ответственность.</p>
+<p>14.7. Если вследствие действий Пользователя к Оператору будут предъявлены претензии, требования или иски третьих лиц либо государственных органов (включая требования, связанные с неправомерным раскрытием персональных данных или переписки), Пользователь обязуется урегулировать такие требования самостоятельно и за свой счёт, а также возместить Оператору документально подтверждённые расходы, понесённые в связи с их рассмотрением.</p>
+<p>14.8. Оператор не несёт ответственности за обработку данных поставщиком искусственного интеллекта, почтовым сервисом, хостингом сайта и иными третьими лицами, а также за содержание и последствия их политик.</p>
+<p>14.9. Оператор не несёт ответственности за недоступность сайта проекта, невозможность проверки актуальности Политики и за последствия применения редакции, принятой Пользователем ранее (пункт 2.5).</p>
+<p>14.10. Оператор не несёт ответственности за утрату, повреждение или удаление локальных журналов и отчётов, включая их удаление Пользователем, сторонним программным обеспечением или третьими лицами, получившими доступ к устройству.</p>
+<p>14.11. Положения настоящего раздела не применяются в той части, в которой исключение или ограничение ответственности не допускается применимым законодательством, в частности при умысле или грубой неосторожности Оператора, а также в отношении обязательных норм о защите прав потребителей и прав субъектов персональных данных. В таких случаях ответственность Оператора ограничивается пределами, прямо установленными законом.</p>
+<p>14.12. Если применимым законодательством допускается ограничение размера ответственности, совокупная ответственность Оператора ограничивается суммой, фактически уплаченной Пользователем за использование Мода; при безвозмездном распространении Мода — минимальным пределом, допускаемым применимым законодательством.</p>
+<p>14.13. Признание отдельного положения настоящего раздела недействительным или неисполнимым не влечёт недействительности остальных его положений и Политики в целом; недействительное положение применяется в объёме, максимально близком к допустимому по закону.</p>
+</section>
+<section class="content-card glass-card">
+<h2>Кратко для пользователя</h2>
+<p>Пишется автоматически. CortexLog встроен в Cortex и включается сам при запуске игры, ещё до входа в мир. Отключить запись в настройках нельзя — только удалить Мод.</p>
+<p>Что попадает в журнал: запуск игры и действия Мода, весь чат и ответы Cortex (включая личные сообщения), обращения к поставщику искусственного интеллекта, домены и пути сетевых запросов, пути файлов, ваш локальный счётчик бюджета.</p>
+<p>Что не попадает: ключи доступа, пароли, токены, содержимое чужих файлов. Файлов куки, средств отслеживания и аналитики нет.</p>
+<p>Никуда не отправляется. Всё лежит на вашем компьютере: журналы — в папке   CortexLogs   внутри директории игры, отчёты — в   CortexLogs/reports/  . Отчёт создаётся только по команде   /cortexlog export   и только на диск. Отправить его можете лишь вы сами — письмом на dev.skyshield@gmail.com, чтобы разобраться в причине ошибки. Сообщения поставщику искусственного интеллекта при этом всё равно уходят: это отдельный процесс.</p>
+<p>Как удалить: закройте игру и удалите папку   CortexLogs  . Письмо, которое вы уже отправили, так не удалится — напишите на dev.skyshield@gmail.com с просьбой удалить отчёт.</p>
+<p>Перед отправкой откройте отчёт. В него попадает журнал самой игры   latest.log  , а там может оказаться лишнее: адреса серверов, имена, пути к файлам.</p>
+<p>Ответы и ответственность. На письма отвечаем в срок до 30 рабочих дней, при необходимости продлеваем ещё на 30 с уведомлением. Мод предоставляется «как есть». За то, что вы сами отправили, опубликовали или написали в чате, отвечаете вы, а не разработчик.</p>
+</section>
+</div>
+<div class="policy" lang="en" data-policy="en">
+<div class="page-intro"><h1>Privacy Policy</h1><p class="lead">CortexLog: what the mod records, where the data is kept and how to delete it.</p></div>
+<section class="content-card glass-card">
+<p><strong>Policy version:</strong> 1.1</p>
+<p><strong>Effective date:</strong> 16:00, 23 December 2026</p>
+<p><strong>Operator (developer):</strong> toxicworn</p>
+<p><strong>Project website:</strong> <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">toxicworn.github.io/site</a></p>
+<p><strong>Contact for data-processing inquiries:</strong> dev.skyshield@gmail.com</p>
+</section>
+<section class="content-card glass-card">
+<h2>1. General Provisions</h2>
+<p>1.1. This Privacy Policy (the "Policy") governs the collection, logging, storage, use, and disclosure of data in connection with the Cortex mod for Minecraft (the "Mod") and its built-in diagnostic subsystem CortexLog (the "CortexLog" or the "Subsystem"), as well as the rights of the person who installs and uses the Mod (the "User").</p>
+<p>1.2. CortexLog is a built-in subsystem of the Mod. No separate installation of the Subsystem is required: it forms part of the Mod and operates automatically each time Minecraft is launched with the Mod installed.</p>
+<p>1.3. The purpose of the Subsystem is to record the sequence of the Mod's operations in order to reconstruct the course of events, identify the causes of errors, and enable their subsequent remediation.</p>
+<p>1.4. Installation and use of the Mod constitute the User's acceptance of the terms of this Policy. The procedure for obtaining consent is set out in Section 2. If the User does not accept these terms, the User shall refrain from using the Mod or shall remove it.</p>
+<p>1.5. This version of the Policy applies to the built-in Subsystem and supersedes previous versions governing the operation of CortexLog as a separately distributed component.</p>
+</section>
+<section class="content-card glass-card">
+<h2>2. User Consent and Policy Version Verification</h2>
+<p>2.1. Upon the first launch of the Mod, the User is presented with the text of this Policy and a mandatory consent checkbox. The game cannot continue launching until the checkbox is selected.</p>
+<p>2.2. Consent given under clause 2.1 extends to diagnostic logging throughout all subsequent sessions of use of the Mod. Separate confirmation of the start of logging is not requested at each launch.</p>
+<p>2.3. On subsequent launches, the Mod verifies the current version of the Policy at <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">toxicworn.github.io/site</a>.</p>
+<p>2.4. If the published version of the Policy differs from the version previously accepted by the User, the User is shown a notice of the change and an opportunity to review the new version. The game may continue launching only after renewed consent to the new version.</p>
+<p>2.5. If the website is unavailable (no network connection, timeout, or error response), the version check is deemed not completed. In such case, the game is permitted to launch with a warning that the currency of the Policy could not be verified. Launch is not blocked by reason of the website's unavailability; until a successful check, the version of the Policy previously accepted by the User applies.</p>
+<p>2.6. The version check is limited to a request for the number of the published version and does not entail transmission of logs, reports, or their contents. The website is contacted over HTTPS; the website's hosting provider may process standard network data (in particular, the IP address) to the extent necessary to serve the response.</p>
+<p>2.7. Withdrawal of consent is effected by discontinuing use of the Mod and removing it. Withdrawal of consent does not entail automatic deletion of previously created local files; such deletion is performed in accordance with Section 9.</p>
+</section>
+<section class="content-card glass-card">
+<h2>3. Commencement of Diagnostic Logging and Purposes of Processing</h2>
+<p>3.1. Diagnostic logging is initiated automatically during the startup of Minecraft with the Mod installed, <strong>before entry into a world or connection to a server</strong>. The log may therefore capture events of the initial loading stages, including failures during initialization of the Mod.</p>
+<p>3.2. Logging is enabled by default. No toggle allowing logging to be disabled through the Mod's interface is provided.</p>
+<p>3.3. Data is processed for the following purposes: identifying the stage at which an error occurred; determining the operations that preceded it; identifying the service addressed by the Mod; measuring response times; and reproducing and remedying defects.</p>
+<p>3.4. The export command does not initiate logging. It compiles a report from diagnostic files already created.</p>
+</section>
+<section class="content-card glass-card">
+<h2>4. Categories of Data Logged</h2>
+<p>4.1. The log includes the following categories of data:</p>
+<table class="policy-table"><tbody><tr><th scope="row"><strong>Minecraft startup and operation</strong></th><td>Startup stages, opening of interface screens, entry into and exit from a world.</td></tr><tr><th scope="row"><strong>Mod operations</strong></th><td>Sequence of operations performed, their results, and error details.</td></tr><tr><th scope="row"><strong>Chat and Cortex responses</strong></th><td>All messages submitted by the User in the in-game chat, including private (direct) messages, as well as the text of Cortex responses.</td></tr><tr><th scope="row"><strong>Interaction with the AI provider</strong></th><td>Name of the selected provider, model, number of requests, and provider response time.</td></tr><tr><th scope="row"><strong>Remaining budget</strong></th><td>The value of the local budget counter configured by the User in the Mod's settings, expressed as a percentage. This indicator does not reflect the actual balance, quota, or limit held with the AI provider.</td></tr><tr><th scope="row"><strong>Mod network requests</strong></th><td>Only the domains and request paths contacted by the Mod.</td></tr><tr><th scope="row"><strong>File operations</strong></th><td>Only the names and paths of files read or written by the Mod. The contents of files not created by the Mod are not included in the log.</td></tr></tbody></table>
+<p>4.2. API keys, passwords, and access tokens are not written to the CortexLog log.</p>
+<p>4.3. The User is hereby notified that diagnostic data may contain personal or otherwise confidential information, notwithstanding the exclusions established by clause 4.2. In particular, a file path may reveal the operating system account name, a request address may reveal the address of a private server, and chat text may reveal information disclosed by the User themselves, including in private correspondence.</p>
+</section>
+<section class="content-card glass-card">
+<h2>5. What Is Not Logged and Absence of Tracking</h2>
+<p>5.1. The Subsystem does not log: API keys, passwords, access tokens, or other authentication data; payment details; the actual balance or quota held with the AI provider; or the contents of files not created by the Mod.</p>
+<p>5.2. Neither the Mod nor the Subsystem uses cookies, trackers, visit counters, advertising identifiers, analytics systems, or telemetry. User profiling, behavioural assessment, and disclosure of data to advertising or analytics services are not carried out.</p>
+<p>5.3. No automatic transmission of logs or reports takes place — neither to the Operator nor to third parties. The Mod contains no functionality for network transmission of diagnostic data. The sole means of transmitting a report is its dispatch by the User themselves to the Operator's email address: <strong>dev.skyshield@gmail.com</strong>.</p>
+<p>5.4. The only network request initiated by the Mod itself, apart from user-invoked features, is the Policy version check described in Section 2. Requests to the AI provider are governed by Section 8.</p>
+</section>
+<section class="content-card glass-card">
+<h2>6. Contents of the Report Generated by <code>/cortexlog export</code></h2>
+<p>6.1. The <code>/cortexlog export</code> command generates a diagnostic report comprising:</p>
+<ul><li>CortexLog logs;</li><li>the Minecraft log file <code>latest.log</code>, where available;</li><li>the most recent available Minecraft crash report.</li></ul>
+<p>6.2. The report is saved exclusively to the User's local disk in the <code>CortexLogs/reports/</code> directory, located within the <code>CortexLogs</code> subdirectory of the Minecraft working directory. The export command does not transmit the generated report over the network.</p>
+<p>6.3. <code>latest.log</code> and the crash report are created by Minecraft, not by CortexLog. Accordingly, the exported report may contain information beyond the Subsystem's own log, including data on third-party mods, game and system versions, player names, server addresses, chat messages, and local file paths. The exclusions established by clauses 4.2 and 5.1 apply to the CortexLog log and are not guaranteed with respect to third-party files included in the report. The most recent available crash report may relate to a previous game session or to an issue unrelated to the Mod.</p>
+<p>6.4. Before sending the report by email or by any other means, the User shall open the report and review the contents of all files included in it. Where a single excerpt is sufficient for diagnostic purposes, only that excerpt should be transmitted.</p>
+<p>6.5. Reports containing passwords, API keys, access tokens, private addresses, or correspondence that the User does not intend to disclose shall not be published or transmitted. The User bears responsibility for the composition of the information they transmit.</p>
+<p>6.6. The User determines the composition of the information sent to the Operator independently and at their own discretion. The Operator does not pre-screen, filter, edit, or moderate the contents of a report and has no technical means of influencing its composition prior to dispatch.</p>
+<p>6.7. By sending a report, the User confirms that they have reviewed its contents, that the disclosure of the information contained therein is made voluntarily and knowingly, and that they hold all necessary rights and consents of third parties (including participants in correspondence, server owners, and other persons) whose data may be contained in the report. Responsibility for the absence of such rights and consents rests solely with the User.</p>
+</section>
+<section class="content-card glass-card">
+<h2>7. Data Storage and Third-Party Access</h2>
+<p>7.1. <strong>Log storage.</strong> CortexLog logs are stored in the <code>CortexLogs</code> directory located in the Minecraft working directory (the game directory specified in the launcher settings). Processing takes place locally on the User's device.</p>
+<p>7.2. <strong>Report storage.</strong> Exported reports are stored in the <code>CortexLogs/reports/</code> directory.</p>
+<p>7.3. <strong>Automatic transmission.</strong> CortexLog does not automatically transmit diagnostic logs or exported reports. The <code>/cortexlog export</code> command creates a file on the local disk and does not send it to the Operator or to any other party.</p>
+<p>7.4. <strong>Transmission at the User's initiative.</strong> A report may be transmitted solely by the User themselves, by attaching the file to an email addressed to the Operator: <strong>dev.skyshield@gmail.com</strong>. Such transmission is voluntary and serves the purpose of investigating the causes of an error, crash, or incorrect operation of the Mod. Upon dispatch of the email, the Operator gains access to the contents of the report. No other means of obtaining the User's data by the Operator is provided.</p>
+<p>7.5. Where the User posts a report in a public repository, on a forum, or in an open channel, its contents become accessible to an unrestricted circle of persons. Deletion of a local file does not result in the deletion of copies previously sent by email or published.</p>
+<p>7.6. The Operator has no remote access to the User's local logs or reports.</p>
+<p>7.7. The Operator is not the initiator of any data transmission and does not induce the User to send data. Receipt of a report by email does not give rise to any obligation on the Operator to verify the lawfulness of the disclosure, the completeness of the report, or the existence of third-party consents.</p>
+<p>7.8. Responsibility for publishing reports in open sources, for transmitting them to third parties, for the choice of transmission channel, and for the consequences of such disclosure rests solely with the User.</p>
+</section>
+<section class="content-card glass-card">
+<h2>8. Distinction Between Diagnostic Logging and Requests to AI Providers</h2>
+<p>8.1. CortexLog diagnostic logging and the Mod's requests to an AI provider are separate processes.</p>
+<p>8.2. When AI features are used, the Mod transmits to the selected provider the text of the User's message and, where the feature in use so provides, the conversation history or other context. Such transmission occurs irrespective of whether a diagnostic log is being kept and irrespective of whether the export command has been executed.</p>
+<p>8.3. Data received by an AI provider is processed in accordance with that provider's terms of use and privacy policy. The Operator does not control such processing. Deletion of logs or cessation of logging does not terminate the Mod's requests to the provider.</p>
+</section>
+<section class="content-card glass-card">
+<h2>9. Logging Controls and Data Deletion</h2>
+<p>9.1. <strong>Logging settings.</strong> Logging is enabled automatically upon installation of the Mod. Disabling logging through the Mod's interface, including separate disabling of chat text logging, is not provided. The sole means of fully terminating logging is to discontinue use of the Mod and remove it.</p>
+<p>9.2. <strong>Log retention period.</strong> Automatic deletion, size limits, and file rotation are not applied. Logs and reports are retained indefinitely, until deleted by the User.</p>
+<p>9.3. <strong>Deletion of local files.</strong> To delete the data, the User shall close Minecraft and delete the <code>CortexLogs</code> directory in its entirety or individual files contained within it, including the <code>CortexLogs/reports/</code> directory. Deletion of files while the game is running does not terminate logging: files are created anew during the current session.</p>
+<p>9.4. <strong>Reports transmitted to the Operator.</strong> Access to reports voluntarily sent by the User by email is held by the Operator — toxicworn. Such reports are used exclusively to investigate the causes of the reported error and are retained until its remediation or until a deletion request is received. Deletion requests shall be sent to the same address: <strong>dev.skyshield@gmail.com</strong>.</p>
+</section>
+<section class="content-card glass-card">
+<h2>10. Security</h2>
+<p>10.1. The principal protective measures are local storage of data, the absence of automatic transmission, the exclusion of authentication data from logs, and the use of HTTPS for the Policy version check.</p>
+<p>10.2. Local logs and reports are stored unencrypted. Their protection is afforded by the operating system and the access controls of the User's account. The User is independently responsible for restricting access to the device and to the game directory.</p>
+<p>10.3. Transmission of a report at the User's initiative is effected by the means chosen by the User; the Operator does not control the security of the channels used by the User and bears no liability for disclosure of information resulting from such transmission.</p>
+<p>10.4. Upon identification of circumstances liable to affect the composition or security of the data processed, the Operator shall publish a notice on the project website and, where necessary, update this Policy in accordance with Section 2.</p>
+<p>10.5. The Operator does not warrant uninterrupted operation of the Mod or the Subsystem, the absence of errors, compatibility with third-party mods, launchers, or servers, or the preservation of data on the User's device.</p>
+<p>10.6. The Operator does not control and bears no liability for the actions of third parties: email services, the website's hosting provider, AI providers, server owners, developers of third-party mods, and other services accessed by the User.</p>
+<p>10.7. The User is independently responsible for backing up game data, protecting the device, and restricting access to their account and to the game directory.</p>
+</section>
+<section class="content-card glass-card">
+<h2>11. User Rights</h2>
+<p>11.1. The User has the right to access their data by directly viewing the files in the <code>CortexLogs</code> directory, as such data is stored locally and in readable form.</p>
+<p>11.2. The User has the right to delete the data in accordance with clause 9.3. Performance of such deletion by the Operator is neither required nor technically possible.</p>
+<p>11.3. The User has the right to withdraw consent to processing by discontinuing use of the Mod. Given the absence of a logging toggle, withdrawal of consent in respect of individual categories of data, including chat text, is not provided.</p>
+<p>11.4. In respect of reports sent by the User by email, the User has the right to request information on their composition, to require their correction or deletion, and to withdraw consent to their further retention. Requests shall be sent to: <strong>dev.skyshield@gmail.com</strong>. Requests are considered within a reasonable period.</p>
+<p>11.5. The User has the right to lodge a complaint with the competent authority for the protection of data subjects' rights in accordance with applicable law.</p>
+<p>11.6. The reasonable period referred to in clause 11.4 means a period not exceeding <strong>30 (thirty) business days</strong> from the date of receipt of the request. The period begins on the day following the day on which the email is received at the Operator's address. Weekends and public holidays are not counted towards the period.</p>
+<p>11.7. The Operator may extend the review period once by an additional 30 (thirty) business days where the request requires additional verification, a request for information from the applicant, or technical examination, provided the applicant is notified within the original period.</p>
+<p>11.8. A request is deemed duly received only if sent to the Operator's email address specified in this Policy. Requests submitted through other channels (messengers, social networks, forums, comments, in-game chats) are not subject to review under this Section, and no review period runs in respect of them.</p>
+<p>11.9. The Operator may decline to review a request on its merits where: the applicant cannot be associated with a report previously sent to the Operator; the request does not concern data processed by the Operator; the request relates to local files whose deletion is performed by the User independently (clauses 9.3, 11.2); or the request repeats a matter already resolved or is manifestly abusive. Declining review is permitted within the limits established by applicable law, with notification of the reasons to the applicant.</p>
+<p>11.10. The reply is sent to the address from which the request originated. The Operator bears no liability for non-receipt or late receipt of a reply due to circumstances on the applicant's side, including spam filtering, a full mailbox, blocking of the sender, or provision of an inaccurate address.</p>
+<p>11.11. Review of a request does not entail any obligation on the Operator to remedy a technical defect, release an update, or provide individual technical support.</p>
+</section>
+<section class="content-card glass-card">
+<h2>12. Minors' Data</h2>
+<p>12.1. The Mod is not intended for independent use by persons below the age at which applicable law permits independent consent to the processing of personal data. Such use is permitted with the consent of a parent or legal guardian.</p>
+<p>12.2. The Operator does not knowingly collect data of minors and does not verify the User's age.</p>
+<p>12.3. Parents and legal guardians are advised to take into account that the log includes the entire text of the in-game chat, including private messages, and to review Sections 4 and 6 before granting consent.</p>
+<p>12.4. A parent or legal guardian has the right to delete local files in accordance with clause 9.3, and to submit a request for deletion of reports previously transmitted to the Operator at: <strong>dev.skyshield@gmail.com</strong>.</p>
+</section>
+<section class="content-card glass-card">
+<h2>13. Final Provisions</h2>
+<p>13.1. The current version of the Policy is published at <a href="https://toxicworn.github.io/site/" target="_blank" rel="noopener noreferrer">the project website</a>.</p>
+<p>13.2. The Operator reserves the right to amend this Policy. Amendments shall be made whenever the categories of data logged, the manner of their transmission, or the method of enabling logging are changed. A revised version takes effect upon publication; the procedure for notification and renewed consent is set out in Section 2.</p>
+<p>13.3. Inquiries concerning the processing of CortexLog data and the contents of diagnostic reports, as well as the reports themselves for the purpose of investigating errors, shall be sent by email to: <strong>dev.skyshield@gmail.com</strong>.</p>
+<p>13.4. The provisions of Section 14 apply to the maximum extent permitted by applicable law and constitute a material condition of use of the Mod. Installation of the Mod and selection of the consent checkbox under clause 2.1 signify the User's acceptance of the terms of Section 14 in full.</p>
+</section>
+<section class="content-card glass-card">
+<h2>14. Limitation of Liability</h2>
+<p>14.1. The Mod and the Subsystem are provided on an "as is" and "as available" basis, without any express or implied warranties, including warranties of fitness for the User's particular purposes, accuracy of diagnostic data, completeness of logs, or absence of errors.</p>
+<p>14.2. Installation and use of the Mod are undertaken by the User voluntarily and at their own risk. The User independently assesses the suitability of the Mod for their game configuration and the consequences of its use.</p>
+<p>14.3. To the maximum extent permitted by applicable law, the Operator shall not be liable for any direct or indirect losses, loss of profit, loss or corruption of data, worlds or saves, game crashes, suspension of accounts or server access, or any other adverse consequences arising in connection with the use of, or inability to use, the Mod.</p>
+<p>14.4. Under no circumstances shall the Operator be liable for the User's acts, decisions, or omissions, including: voluntary transmission of a report to the Operator or to third parties; publication of a report in open sources; disclosure of the User's own personal data or that of third parties; the content of messages sent by the User in the in-game chat and recorded in the log; or infringement of third-party rights, server rules, platform terms of use, or statutory requirements.</p>
+<p>14.5. The Operator is not the author, initiator, or distributor of the User's messages. Recording a message in the log does not signify its endorsement, verification, public placement, or transmission by the Operator.</p>
+<p>14.6. The Operator bears no liability for the accuracy, completeness, currency, or lawfulness of information voluntarily sent by the User. Such information is provided under the User's exclusive responsibility.</p>
+<p>14.7. Should claims, demands, or actions be brought against the Operator by third parties or public authorities as a result of the User's acts (including claims relating to unlawful disclosure of personal data or correspondence), the User undertakes to settle such claims independently and at their own expense, and to reimburse the Operator for documented costs incurred in connection with their handling.</p>
+<p>14.8. The Operator bears no liability for the processing of data by AI providers, email services, the website's hosting provider, or other third parties, nor for the content or consequences of their policies.</p>
+<p>14.9. The Operator bears no liability for unavailability of the project website, for the inability to verify the currency of the Policy, or for the consequences of applying the version previously accepted by the User (clause 2.5).</p>
+<p>14.10. The Operator bears no liability for loss, corruption, or deletion of local logs and reports, including their deletion by the User, by third-party software, or by third parties who have gained access to the device.</p>
+<p>14.11. The provisions of this Section do not apply to the extent that exclusion or limitation of liability is not permitted by applicable law, in particular in cases of the Operator's wilful misconduct or gross negligence, and with respect to mandatory rules on consumer protection and data subjects' rights. In such cases, the Operator's liability is limited to the limits expressly established by law.</p>
+<p>14.12. Where limitation of the amount of liability is permitted by applicable law, the Operator's aggregate liability is limited to the amount actually paid by the User for use of the Mod; where the Mod is distributed free of charge, to the minimum limit permitted by applicable law.</p>
+<p>14.13. If any provision of this Section is held invalid or unenforceable, the remaining provisions of this Section and of the Policy as a whole shall remain in force; the invalid provision shall be applied to the extent most closely approximating what is permissible under law.</p>
+</section>
+<section class="content-card glass-card">
+<h2>In Short</h2>
+<p>Logged automatically. CortexLog is built into Cortex and starts on its own when the game launches, before you even enter a world. Logging cannot be turned off in the settings — only by removing the Mod.</p>
+<p>What goes into the log: game startup and Mod operations, all chat and Cortex responses (including private messages), requests to the AI provider, domains and request paths, file paths, and your local budget counter.</p>
+<p>What does not: API keys, passwords, tokens, or the contents of other people's files. No cookies, trackers, or analytics.</p>
+<p>Nothing is sent anywhere. Everything stays on your computer: logs in the   CortexLogs   folder inside the Minecraft directory, reports in   CortexLogs/reports/  . A report is created only by the   /cortexlog export   command and only on disk. Only you can send it — by email to dev.skyshield@gmail.com, so the cause of the error can be figured out. Your messages to the AI provider still go out regardless: that is a separate process.</p>
+<p>How to delete: close the game and delete the   CortexLogs   folder. An email you have already sent will not be deleted this way — write to dev.skyshield@gmail.com and ask for the report to be removed.</p>
+<p>Open the report before sending it. It includes Minecraft's own   latest.log  , which may contain more than you expect: server addresses, names, file paths.</p>
+<p>Replies and liability. We answer emails within up to 30 business days, extendable once by another 30 with notice. The Mod is provided "as is". Whatever you send, publish, or write in chat is your responsibility, not the developer's.</p>
+</section>
+</div>
+      </section>
+    </div>
+
+    <footer class="site-footer"><span>© Cortex</span><span data-i18n="footerText">Документация сообщества · NeoForge 1.21.1</span></footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
