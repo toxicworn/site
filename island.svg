@@ -1,0 +1,420 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none">
+<defs>
+  <radialGradient id="halo">
+    <stop stop-color="#8FA365" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#687946" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse">
+    <path d="M0 0 72 36M0 36 72 0" stroke="#8FA365" opacity=".22" stroke-width=".8"/>
+  </pattern>
+  <mask id="gridFade"><ellipse cx="260" cy="254" rx="270" ry="187" fill="url(#halo)"/></mask>
+  <g id="grass">
+    <path fill="#4F5D34" d="M-18 0 0 9 18 0v19L0 28l-18-9Z"/>
+    <path fill="#687946" d="M-18 0 0 9v19l-18-9Z"/>
+    <path fill="#8FA365" d="M0-9 18 0 0 9-18 0Z"/>
+    <path fill="#4F5D34" opacity=".5" d="m-11-2 4-2 4 2-4 2Zm14 5 5-2.5 3 1.5-5 2.5Z"/>
+    <path fill="#141414" opacity=".2" d="m-18 7 6 3v5l5 2.5V14l7 3.5V28l-18-9Zm18 9 8-4v4l6-3V8l4-2v13L0 28Z"/>
+  </g>
+  <g id="rock">
+    <path fill="#141414" d="M-18 0 0-9 18 0v19L0 28l-18-9Z"/>
+    <path fill="#535252" d="M-18 0 0 9v19l-18-9Z"/>
+    <path fill="#7A7877" d="M0-9 18 0 0 9-18 0Z"/>
+    <path fill="#535252" opacity=".55" d="M0 9 18 0v19L0 28Z"/>
+    <path fill="#141414" opacity=".32" d="m-14 8 6 3v4l-6-3Zm6 10 5 2.5v4l-5-2.5ZM4 17l7-3.5V18l-7 3.5Z"/>
+  </g>
+  <g id="sprout"><path fill="#4F5D34" d="M-5 0v-8h3v4h2v-9h2v8h2v-4h2v9l-5 3Z"/><path fill="#8FA365" d="M0-12v7h2v-7ZM-5-9v4h2v-4Z"/></g>
+  <g id="pine">
+    <use href="#rock" transform="translate(0 -14) scale(.5 .62)"/>
+    <use href="#grass" transform="translate(0 -36) scale(1.7 1.1)"/>
+    <use href="#grass" transform="translate(0 -50) scale(1.22 1)"/>
+    <use href="#grass" transform="translate(0 -64) scale(.72 .85)"/>
+    <use href="#grass" transform="translate(0 -76) scale(.35 .58)"/>
+  </g>
+</defs>
+<ellipse cx="260" cy="180" rx="242" ry="176" fill="url(#halo)"/>
+<path fill="url(#grid)" d="M0 0H520V440H0Z" mask="url(#gridFade)"/>
+<g stroke="#8FA365" stroke-width="1">
+ <path opacity=".36" d="M260 23 450 132v112L260 353 70 244V132Z" stroke-dasharray="4 7"/>
+ <path opacity=".35" d="M260 55 407 140v86L260 311 113 226V140Z"/>
+ <path opacity=".35" d="M260 5V403M52 121l416 238M468 121 52 359" stroke-dasharray="2 6"/>
+</g>
+<g fill="#8FA365">
+<circle cx="260" cy="23" r="2.8"/>
+<circle cx="450" cy="132" r="2.8"/>
+<circle cx="70" cy="132" r="2.8"/>
+<circle cx="113" cy="140" r="2.8"/>
+<circle cx="407" cy="140" r="2.8"/>
+<circle cx="260" cy="353" r="2.8"/>
+<circle cx="70" cy="244" r="2.8"/>
+<circle cx="450" cy="244" r="2.8"/>
+<rect x="123" y="352" width="3" height="3" opacity=".9"/>
+<rect x="125" y="188" width="2" height="2" opacity=".8"/>
+<rect x="398" y="38" width="4" height="4" opacity=".8"/>
+<rect x="405" y="285" width="3" height="3" opacity=".6"/>
+<rect x="405" y="199" width="3" height="3" opacity=".7"/>
+<rect x="382" y="210" width="4" height="4" opacity=".8"/>
+<rect x="42" y="199" width="4" height="4" opacity=".4"/>
+<rect x="451" y="245" width="4" height="4" opacity=".8"/>
+<rect x="121" y="285" width="4" height="4" opacity=".7"/>
+<rect x="125" y="188" width="3" height="3" opacity=".7"/>
+<rect x="82" y="371" width="4" height="4" opacity=".3"/>
+<rect x="375" y="133" width="3" height="3" opacity=".7"/>
+<rect x="81" y="340" width="2" height="2" opacity=".9"/>
+<rect x="435" y="271" width="2" height="2" opacity=".8"/>
+<rect x="120" y="141" width="3" height="3" opacity=".3"/>
+<rect x="460" y="172" width="4" height="4" opacity=".9"/>
+<rect x="206" y="229" width="2" height="2" opacity=".4"/>
+<rect x="347" y="221" width="3" height="3" opacity=".9"/>
+<rect x="40" y="57" width="2" height="2" opacity=".5"/>
+<rect x="399" y="343" width="2" height="2" opacity=".6"/>
+<rect x="108" y="140" width="2" height="2" opacity=".3"/>
+<rect x="297" y="250" width="3" height="3" opacity=".9"/>
+<rect x="340" y="254" width="2" height="2" opacity=".9"/>
+<rect x="136" y="365" width="2" height="2" opacity=".9"/>
+<rect x="86" y="302" width="3" height="3" opacity=".4"/>
+<rect x="252" y="370" width="4" height="4" opacity=".8"/>
+<rect x="445" y="366" width="4" height="4" opacity=".3"/>
+<rect x="305" y="342" width="3" height="3" opacity=".8"/>
+<rect x="137" y="114" width="3" height="3" opacity=".6"/>
+<rect x="420" y="145" width="2" height="2" opacity=".5"/>
+<rect x="293" y="347" width="4" height="4" opacity=".3"/>
+<rect x="142" y="363" width="2" height="2" opacity=".5"/>
+<rect x="218" y="348" width="2" height="2" opacity=".5"/>
+<rect x="266" y="296" width="2" height="2" opacity=".5"/>
+<rect x="156" y="207" width="4" height="4" opacity=".5"/>
+<rect x="330" y="310" width="4" height="4" opacity=".8"/>
+<rect x="438" y="196" width="2" height="2" opacity=".3"/>
+<rect x="51" y="195" width="2" height="2" opacity=".6"/>
+<rect x="474" y="160" width="2" height="2" opacity=".5"/>
+<rect x="388" y="247" width="3" height="3" opacity=".5"/>
+<rect x="365" y="160" width="4" height="4" opacity=".9"/>
+<rect x="44" y="295" width="4" height="4" opacity=".7"/>
+<rect x="354" y="253" width="2" height="2" opacity=".7"/>
+</g>
+<use href="#grass" transform="translate(107 91) scale(0.6)"/>
+<use href="#rock" transform="translate(386 77) scale(0.77)"/>
+<use href="#grass" transform="translate(425 103) scale(0.32)"/>
+<use href="#rock" transform="translate(51 195) scale(0.5)"/>
+<use href="#grass" transform="translate(470 195) scale(0.72)"/>
+<use href="#grass" transform="translate(92 313) scale(0.78)"/>
+<use href="#rock" transform="translate(405 342) scale(0.65)"/>
+<use href="#grass" transform="translate(305 390) scale(0.42)"/>
+<use href="#rock" transform="translate(153 363) scale(0.38)"/>
+<g transform="translate(260 262) scale(1.23 1.12)">
+<use href="#rock" transform="translate(18 -25) scale(1)"/>
+<use href="#rock" transform="translate(18 -44) scale(1)"/>
+<use href="#rock" transform="translate(18 -63) scale(1)"/>
+<use href="#rock" transform="translate(18 -82) scale(1)"/>
+<use href="#grass" transform="translate(18 -101) scale(1)"/>
+<use href="#rock" transform="translate(-36 -16) scale(1)"/>
+<use href="#rock" transform="translate(0 -16) scale(1)"/>
+<use href="#rock" transform="translate(-72 -35) scale(1)"/>
+<use href="#rock" transform="translate(-36 -35) scale(1)"/>
+<use href="#rock" transform="translate(0 -35) scale(1)"/>
+<use href="#rock" transform="translate(36 -35) scale(1)"/>
+<use href="#rock" transform="translate(72 -35) scale(1)"/>
+<use href="#grass" transform="translate(-72 -54) scale(1)"/>
+<use href="#sprout" transform="translate(-72 -54) scale(1.25)"/>
+<use href="#rock" transform="translate(-36 -54) scale(1)"/>
+<use href="#rock" transform="translate(0 -54) scale(1)"/>
+<use href="#grass" transform="translate(36 -54) scale(1)"/>
+<use href="#rock" transform="translate(36 -60) scale(0.3)"/>
+<use href="#rock" transform="translate(72 -54) scale(1)"/>
+<use href="#rock" transform="translate(-36 -73) scale(1)"/>
+<use href="#rock" transform="translate(0 -73) scale(1)"/>
+<use href="#grass" transform="translate(72 -73) scale(1)"/>
+<use href="#grass" transform="translate(-36 -92) scale(1)"/>
+<use href="#grass" transform="translate(0 -92) scale(1)"/>
+<use href="#rock" transform="translate(-18 -7) scale(1)"/>
+<use href="#rock" transform="translate(18 -7) scale(1)"/>
+<use href="#rock" transform="translate(54 -7) scale(1)"/>
+<use href="#rock" transform="translate(-54 -26) scale(1)"/>
+<use href="#rock" transform="translate(-18 -26) scale(1)"/>
+<use href="#rock" transform="translate(18 -26) scale(1)"/>
+<use href="#rock" transform="translate(54 -26) scale(1)"/>
+<use href="#grass" transform="translate(-54 -45) scale(1)"/>
+<use href="#grass" transform="translate(-18 -45) scale(1)"/>
+<use href="#grass" transform="translate(18 -45) scale(1)"/>
+<use href="#rock" transform="translate(54 -45) scale(1)"/>
+<use href="#rock" transform="translate(90 -45) scale(1)"/>
+<use href="#grass" transform="translate(54 -64) scale(1)"/>
+<use href="#grass" transform="translate(90 -64) scale(1)"/>
+<use href="#rock" transform="translate(0 21) scale(1)"/>
+<use href="#rock" transform="translate(-36 2) scale(1)"/>
+<use href="#rock" transform="translate(0 2) scale(1)"/>
+<use href="#rock" transform="translate(36 2) scale(1)"/>
+<use href="#rock" transform="translate(-72 -17) scale(1)"/>
+<use href="#rock" transform="translate(-36 -17) scale(1)"/>
+<use href="#rock" transform="translate(0 -17) scale(1)"/>
+<use href="#rock" transform="translate(36 -17) scale(1)"/>
+<use href="#rock" transform="translate(72 -17) scale(1)"/>
+<use href="#grass" transform="translate(-72 -36) scale(1)"/>
+<use href="#sprout" transform="translate(-72 -36) scale(1.25)"/>
+<use href="#rock" transform="translate(-36 -36) scale(1)"/>
+<use href="#rock" transform="translate(0 -36) scale(1)"/>
+<use href="#rock" transform="translate(36 -36) scale(1)"/>
+<use href="#grass" transform="translate(72 -36) scale(1)"/>
+<use href="#sprout" transform="translate(72 -36) scale(0.7)"/>
+<use href="#grass" transform="translate(-36 -55) scale(1)"/>
+<use href="#grass" transform="translate(0 -55) scale(1)"/>
+<use href="#rock" transform="translate(36 -55) scale(1)"/>
+<use href="#grass" transform="translate(36 -74) scale(1)"/>
+<use href="#rock" transform="translate(-54 30) scale(1)"/>
+<use href="#rock" transform="translate(-18 30) scale(1)"/>
+<use href="#rock" transform="translate(18 30) scale(1)"/>
+<use href="#rock" transform="translate(54 30) scale(1)"/>
+<use href="#rock" transform="translate(-90 11) scale(1)"/>
+<use href="#rock" transform="translate(-54 11) scale(1)"/>
+<use href="#rock" transform="translate(-18 11) scale(1)"/>
+<use href="#rock" transform="translate(18 11) scale(1)"/>
+<use href="#rock" transform="translate(54 11) scale(1)"/>
+<use href="#rock" transform="translate(90 11) scale(1)"/>
+<use href="#rock" transform="translate(-90 -8) scale(1)"/>
+<use href="#rock" transform="translate(-54 -8) scale(1)"/>
+<use href="#rock" transform="translate(-18 -8) scale(1)"/>
+<use href="#rock" transform="translate(18 -8) scale(1)"/>
+<use href="#rock" transform="translate(54 -8) scale(1)"/>
+<use href="#rock" transform="translate(90 -8) scale(1)"/>
+<use href="#rock" transform="translate(-90 -27) scale(1)"/>
+<use href="#grass" transform="translate(-54 -27) scale(1)"/>
+<use href="#sprout" transform="translate(-54 -27) scale(1.25)"/>
+<use href="#grass" transform="translate(-18 -27) scale(1)"/>
+<use href="#grass" transform="translate(18 -27) scale(1)"/>
+<use href="#grass" transform="translate(54 -27) scale(1)"/>
+<use href="#sprout" transform="translate(54 -27) scale(0.7)"/>
+<use href="#grass" transform="translate(90 -27) scale(1)"/>
+<use href="#grass" transform="translate(-90 -46) scale(1)"/>
+<use href="#pine" transform="translate(-90 -46) scale(1.22)"/>
+<use href="#rock" transform="translate(-72 39) scale(1)"/>
+<use href="#rock" transform="translate(-36 39) scale(1)"/>
+<use href="#rock" transform="translate(36 39) scale(1)"/>
+<use href="#rock" transform="translate(72 39) scale(1)"/>
+<use href="#rock" transform="translate(-72 20) scale(1)"/>
+<use href="#rock" transform="translate(-36 20) scale(1)"/>
+<use href="#rock" transform="translate(36 20) scale(1)"/>
+<use href="#rock" transform="translate(72 20) scale(1)"/>
+<use href="#rock" transform="translate(-108 1) scale(1)"/>
+<use href="#rock" transform="translate(-72 1) scale(1)"/>
+<use href="#rock" transform="translate(-36 1) scale(1)"/>
+<use href="#rock" transform="translate(0 1) scale(1)"/>
+<use href="#rock" transform="translate(36 1) scale(1)"/>
+<use href="#rock" transform="translate(72 1) scale(1)"/>
+<use href="#rock" transform="translate(108 1) scale(1)"/>
+<use href="#rock" transform="translate(-108 -18) scale(1)"/>
+<use href="#grass" transform="translate(-72 -18) scale(1)"/>
+<use href="#grass" transform="translate(-36 -18) scale(1)"/>
+<use href="#grass" transform="translate(0 -18) scale(1)"/>
+<use href="#grass" transform="translate(36 -18) scale(1)"/>
+<use href="#grass" transform="translate(72 -18) scale(1)"/>
+<use href="#sprout" transform="translate(72 -18) scale(0.7)"/>
+<use href="#rock" transform="translate(108 -18) scale(1)"/>
+<use href="#rock" transform="translate(-108 -37) scale(1)"/>
+<use href="#grass" transform="translate(108 -37) scale(1)"/>
+<use href="#pine" transform="translate(108 -37) scale(1.22)"/>
+<use href="#grass" transform="translate(-108 -56) scale(1)"/>
+<use href="#sprout" transform="translate(-108 -56) scale(1)"/>
+<use href="#rock" transform="translate(-54 48) scale(1)"/>
+<use href="#rock" transform="translate(54 48) scale(1)"/>
+<use href="#rock" transform="translate(-90 29) scale(1)"/>
+<use href="#rock" transform="translate(-54 29) scale(1)"/>
+<use href="#rock" transform="translate(54 29) scale(1)"/>
+<use href="#rock" transform="translate(90 29) scale(1)"/>
+<use href="#rock" transform="translate(126 29) scale(1)"/>
+<use href="#rock" transform="translate(-126 10) scale(1)"/>
+<use href="#rock" transform="translate(-90 10) scale(1)"/>
+<use href="#rock" transform="translate(-54 10) scale(1)"/>
+<use href="#rock" transform="translate(-18 10) scale(1)"/>
+<use href="#rock" transform="translate(18 10) scale(1)"/>
+<use href="#rock" transform="translate(54 10) scale(1)"/>
+<use href="#rock" transform="translate(90 10) scale(1)"/>
+<use href="#rock" transform="translate(126 10) scale(1)"/>
+<use href="#rock" transform="translate(-126 -9) scale(1)"/>
+<use href="#rock" transform="translate(-90 -9) scale(1)"/>
+<use href="#grass" transform="translate(-54 -9) scale(1)"/>
+<use href="#grass" transform="translate(-18 -9) scale(1)"/>
+<use href="#grass" transform="translate(18 -9) scale(1)"/>
+<use href="#grass" transform="translate(54 -9) scale(1)"/>
+<use href="#rock" transform="translate(90 -9) scale(1)"/>
+<use href="#grass" transform="translate(126 -9) scale(1)"/>
+<use href="#sprout" transform="translate(126 -9) scale(1.25)"/>
+<use href="#grass" transform="translate(-126 -28) scale(1)"/>
+<use href="#sprout" transform="translate(-126 -28) scale(1.25)"/>
+<use href="#grass" transform="translate(-90 -28) scale(1)"/>
+<use href="#grass" transform="translate(90 -28) scale(1)"/>
+<use href="#sprout" transform="translate(90 -28) scale(1)"/>
+<use href="#rock" transform="translate(-108 57) scale(1)"/>
+<use href="#rock" transform="translate(-72 57) scale(1)"/>
+<use href="#rock" transform="translate(-108 38) scale(1)"/>
+<use href="#rock" transform="translate(-72 38) scale(1)"/>
+<use href="#rock" transform="translate(72 38) scale(1)"/>
+<use href="#rock" transform="translate(108 38) scale(1)"/>
+<use href="#rock" transform="translate(-108 19) scale(1)"/>
+<use href="#rock" transform="translate(-72 19) scale(1)"/>
+<use href="#rock" transform="translate(-36 19) scale(1)"/>
+<use href="#rock" transform="translate(0 19) scale(1)"/>
+<use href="#rock" transform="translate(36 19) scale(1)"/>
+<use href="#rock" transform="translate(72 19) scale(1)"/>
+<use href="#rock" transform="translate(108 19) scale(1)"/>
+<use href="#rock" transform="translate(-108 0) scale(1)"/>
+<use href="#grass" transform="translate(-72 0) scale(1)"/>
+<use href="#sprout" transform="translate(-72 0) scale(1.25)"/>
+<use href="#grass" transform="translate(-36 0) scale(1)"/>
+<use href="#rock" transform="translate(-36 -6) scale(0.3)"/>
+<use href="#grass" transform="translate(0 0) scale(1)"/>
+<use href="#grass" transform="translate(36 0) scale(1)"/>
+<use href="#rock" transform="translate(72 0) scale(1)"/>
+<use href="#grass" transform="translate(108 0) scale(1)"/>
+<use href="#grass" transform="translate(-108 -19) scale(1)"/>
+<use href="#pine" transform="translate(-108 -19) scale(1.22)"/>
+<use href="#grass" transform="translate(72 -19) scale(1)"/>
+<use href="#rock" transform="translate(54 85) scale(1)"/>
+<use href="#rock" transform="translate(54 66) scale(1)"/>
+<use href="#rock" transform="translate(-90 47) scale(1)"/>
+<use href="#rock" transform="translate(-54 47) scale(1)"/>
+<use href="#rock" transform="translate(54 47) scale(1)"/>
+<use href="#rock" transform="translate(-90 28) scale(1)"/>
+<use href="#rock" transform="translate(-54 28) scale(1)"/>
+<use href="#rock" transform="translate(-18 28) scale(1)"/>
+<use href="#rock" transform="translate(18 28) scale(1)"/>
+<use href="#rock" transform="translate(54 28) scale(1)"/>
+<use href="#rock" transform="translate(90 28) scale(1)"/>
+<use href="#rock" transform="translate(-90 9) scale(1)"/>
+<use href="#grass" transform="translate(-54 9) scale(1)"/>
+<use href="#grass" transform="translate(-18 9) scale(1)"/>
+<use href="#grass" transform="translate(18 9) scale(1)"/>
+<use href="#grass" transform="translate(54 9) scale(1)"/>
+<use href="#sprout" transform="translate(54 9) scale(1.25)"/>
+<use href="#rock" transform="translate(90 9) scale(1)"/>
+<use href="#grass" transform="translate(-90 -10) scale(1)"/>
+<use href="#grass" transform="translate(90 -10) scale(1)"/>
+<use href="#pine" transform="translate(90 -10) scale(1)"/>
+<use href="#rock" transform="translate(-36 94) scale(1)"/>
+<use href="#rock" transform="translate(36 94) scale(1)"/>
+<use href="#rock" transform="translate(-72 75) scale(1)"/>
+<use href="#rock" transform="translate(-36 75) scale(1)"/>
+<use href="#rock" transform="translate(36 75) scale(1)"/>
+<use href="#rock" transform="translate(72 75) scale(1)"/>
+<use href="#rock" transform="translate(-72 56) scale(1)"/>
+<use href="#rock" transform="translate(-36 56) scale(1)"/>
+<use href="#rock" transform="translate(36 56) scale(1)"/>
+<use href="#rock" transform="translate(72 56) scale(1)"/>
+<use href="#rock" transform="translate(-108 37) scale(1)"/>
+<use href="#rock" transform="translate(-72 37) scale(1)"/>
+<use href="#rock" transform="translate(-36 37) scale(1)"/>
+<use href="#rock" transform="translate(0 37) scale(1)"/>
+<use href="#rock" transform="translate(36 37) scale(1)"/>
+<use href="#rock" transform="translate(72 37) scale(1)"/>
+<use href="#rock" transform="translate(108 37) scale(1)"/>
+<use href="#grass" transform="translate(-108 18) scale(1)"/>
+<use href="#sprout" transform="translate(-108 18) scale(1)"/>
+<use href="#rock" transform="translate(-72 18) scale(1)"/>
+<use href="#grass" transform="translate(-36 18) scale(1)"/>
+<use href="#grass" transform="translate(0 18) scale(1)"/>
+<use href="#grass" transform="translate(36 18) scale(1)"/>
+<use href="#rock" transform="translate(36 12) scale(0.3)"/>
+<use href="#rock" transform="translate(72 18) scale(1)"/>
+<use href="#rock" transform="translate(108 18) scale(1)"/>
+<use href="#grass" transform="translate(-72 -1) scale(1)"/>
+<use href="#rock" transform="translate(-72 -7) scale(0.3)"/>
+<use href="#rock" transform="translate(72 -1) scale(1)"/>
+<use href="#grass" transform="translate(108 -1) scale(1)"/>
+<use href="#grass" transform="translate(72 -20) scale(1)"/>
+<use href="#rock" transform="translate(-54 84) scale(1)"/>
+<use href="#rock" transform="translate(-18 84) scale(1)"/>
+<use href="#rock" transform="translate(18 84) scale(1)"/>
+<use href="#rock" transform="translate(-90 65) scale(1)"/>
+<use href="#rock" transform="translate(-54 65) scale(1)"/>
+<use href="#rock" transform="translate(-18 65) scale(1)"/>
+<use href="#rock" transform="translate(18 65) scale(1)"/>
+<use href="#rock" transform="translate(54 65) scale(1)"/>
+<use href="#rock" transform="translate(126 65) scale(1)"/>
+<use href="#rock" transform="translate(-126 46) scale(1)"/>
+<use href="#rock" transform="translate(-90 46) scale(1)"/>
+<use href="#rock" transform="translate(-54 46) scale(1)"/>
+<use href="#rock" transform="translate(-18 46) scale(1)"/>
+<use href="#rock" transform="translate(18 46) scale(1)"/>
+<use href="#rock" transform="translate(54 46) scale(1)"/>
+<use href="#rock" transform="translate(90 46) scale(1)"/>
+<use href="#rock" transform="translate(126 46) scale(1)"/>
+<use href="#rock" transform="translate(-126 27) scale(1)"/>
+<use href="#rock" transform="translate(-90 27) scale(1)"/>
+<use href="#grass" transform="translate(-54 27) scale(1)"/>
+<use href="#grass" transform="translate(-18 27) scale(1)"/>
+<use href="#grass" transform="translate(18 27) scale(1)"/>
+<use href="#grass" transform="translate(54 27) scale(1)"/>
+<use href="#sprout" transform="translate(54 27) scale(1)"/>
+<use href="#rock" transform="translate(90 27) scale(1)"/>
+<use href="#rock" transform="translate(126 27) scale(1)"/>
+<use href="#grass" transform="translate(-126 8) scale(1)"/>
+<use href="#rock" transform="translate(-90 8) scale(1)"/>
+<use href="#rock" transform="translate(90 8) scale(1)"/>
+<use href="#rock" transform="translate(126 8) scale(1)"/>
+<use href="#grass" transform="translate(-90 -11) scale(1)"/>
+<use href="#sprout" transform="translate(-90 -11) scale(1.25)"/>
+<use href="#grass" transform="translate(90 -11) scale(1)"/>
+<use href="#grass" transform="translate(126 -11) scale(1)"/>
+<use href="#rock" transform="translate(-36 93) scale(1)"/>
+<use href="#rock" transform="translate(-72 74) scale(1)"/>
+<use href="#rock" transform="translate(-36 74) scale(1)"/>
+<use href="#rock" transform="translate(0 74) scale(1)"/>
+<use href="#rock" transform="translate(36 74) scale(1)"/>
+<use href="#rock" transform="translate(72 74) scale(1)"/>
+<use href="#rock" transform="translate(-72 55) scale(1)"/>
+<use href="#rock" transform="translate(-36 55) scale(1)"/>
+<use href="#rock" transform="translate(0 55) scale(1)"/>
+<use href="#rock" transform="translate(36 55) scale(1)"/>
+<use href="#rock" transform="translate(72 55) scale(1)"/>
+<use href="#rock" transform="translate(108 55) scale(1)"/>
+<use href="#rock" transform="translate(-72 36) scale(1)"/>
+<use href="#grass" transform="translate(-36 36) scale(1)"/>
+<use href="#grass" transform="translate(0 36) scale(1)"/>
+<use href="#grass" transform="translate(36 36) scale(1)"/>
+<use href="#rock" transform="translate(72 36) scale(1)"/>
+<use href="#rock" transform="translate(108 36) scale(1)"/>
+<use href="#rock" transform="translate(-72 17) scale(1)"/>
+<use href="#grass" transform="translate(72 17) scale(1)"/>
+<use href="#grass" transform="translate(108 17) scale(1)"/>
+<use href="#sprout" transform="translate(108 17) scale(1.25)"/>
+<use href="#grass" transform="translate(-72 -2) scale(1)"/>
+<use href="#rock" transform="translate(-54 83) scale(1)"/>
+<use href="#rock" transform="translate(18 83) scale(1)"/>
+<use href="#rock" transform="translate(-54 64) scale(1)"/>
+<use href="#rock" transform="translate(-18 64) scale(1)"/>
+<use href="#rock" transform="translate(18 64) scale(1)"/>
+<use href="#rock" transform="translate(54 64) scale(1)"/>
+<use href="#rock" transform="translate(-90 45) scale(1)"/>
+<use href="#grass" transform="translate(-54 45) scale(1)"/>
+<use href="#grass" transform="translate(-18 45) scale(1)"/>
+<use href="#rock" transform="translate(-18 39) scale(0.3)"/>
+<use href="#grass" transform="translate(18 45) scale(1)"/>
+<use href="#grass" transform="translate(54 45) scale(1)"/>
+<use href="#sprout" transform="translate(54 45) scale(0.7)"/>
+<use href="#grass" transform="translate(-90 26) scale(1)"/>
+<use href="#rock" transform="translate(-36 92) scale(1)"/>
+<use href="#rock" transform="translate(-36 73) scale(1)"/>
+<use href="#rock" transform="translate(0 73) scale(1)"/>
+<use href="#grass" transform="translate(-36 54) scale(1)"/>
+<use href="#grass" transform="translate(0 54) scale(1)"/>
+<use href="#rock" transform="translate(0 48) scale(0.3)"/>
+<use href="#grass" transform="translate(36 54) scale(1)"/>
+<use href="#grass" transform="translate(72 54) scale(1)"/>
+<use href="#rock" transform="translate(-18 101) scale(1)"/>
+<use href="#rock" transform="translate(-18 82) scale(1)"/>
+<use href="#grass" transform="translate(-18 63) scale(1)"/>
+<use href="#grass" transform="translate(18 63) scale(1)"/>
+<use href="#grass" transform="translate(54 63) scale(1)"/>
+<use href="#sprout" transform="translate(54 63) scale(1)"/>
+</g>
+<ellipse cx="260" cy="259" rx="62" ry="19" fill="#141414" opacity=".32"/>
+<path stroke="#BAB7B5" opacity=".65" d="m260 222 76 38-76 38-76-38Z"/>
+<path stroke="#BAB7B5" opacity=".4" stroke-dasharray="3 5" d="m260 213 94 47-94 47-94-47Z"/>
+<g transform="translate(105 -2) scale(.242)">
+  <path fill="#141414" stroke="#8FA365" stroke-width="6" d="M301 418 640 227 978 418V815L640 1008 301 815Z"/>
+  <path fill="#BAB7B5" d="M315 417L636 243Q640 241 645 243L960 420Q966 424 960 428L796 521Q791 524 786 521L645 445Q640 442 636 444L492 520Q487 522 482 520L315 425Q310 421 315 417Z"/>
+  <path fill="#7A7877" d="M301 460Q301 453 307 456L464 543Q468 545 468 550V722Q468 727 473 729L640 819V991Q637 991 634 989L307 809Q303 807 303 802Z"/>
+  <path fill="#535252" d="M639 819L866 691Q871 688 876 691L968 742Q972 744 972 750V802Q972 807 968 809L644 989Q641 991 639 991Z"/>
+  <path fill="#687946" d="M524 572L640 510L755 572L754 696L639 760L524 696Z"/>
+  <path fill="#8FA365" d="M524 572L636 511Q640 509 644 511L755 572L639 636Z"/>
+  <path fill="#4F5D34" d="M639 636L755 572L754 696L639 760Z"/>
+</g>
+</svg>

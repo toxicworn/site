@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,follow">
+  <title data-en="Page not found — Cortex">Страница не найдена — Cortex</title>
+  <script>
+    // The host can serve this page at any missing URL, including nested paths.
+    if (/^https?:$/.test(location.protocol) && !location.pathname.endsWith("/404.html")) {
+      const base = document.createElement("base");
+      base.href = location.pathname.startsWith("/site/") ? "/site/" : "/";
+      document.head.appendChild(base);
+    }
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="icon" type="image/svg+xml" href="cortex.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Главная",
+        "item": "https://toxicworn.github.io/site/index.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Гайд",
+        "item": "https://toxicworn.github.io/site/index.html#toc-heading"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Ошибка 404",
+        "item": "https://toxicworn.github.io/site/404.html"
+      }
+    ]
+  }
+  </script>
+  <script src="language.js" defer></script>
+</head>
+<body class="standalone">
+  <div class="background-effects" aria-hidden="true">
+    <span class="glow glow-one"></span>
+    <span class="glow glow-two"></span>
+    <span class="glow glow-three"></span>
+    <span class="noise"></span>
+  </div>
+
+  <main class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Cortex — на главную" data-en-aria="Cortex — home">
+        <img class="brand-mark" src="cortex.svg" alt="" width="48" height="48">
+        <span class="brand-copy">
+          <span class="brand-name">Cortex</span>
+          <span class="brand-subtitle" data-en="AI assistant for Minecraft">ИИ-помощник для Minecraft</span>
+        </span>
+      </a>
+      <div class="header-badges"><button class="version-pill switch-lang" type="button" lang="en" aria-label="English">EN</button>
+        <span class="status-pill"><span class="status-dot"></span><span data-en="Documentation">Документация</span></span>
+        <span class="version-pill">NeoForge 1.21.1</span>
+      </div>
+    </header>
+
+    <nav class="breadcrumbs" aria-label="Хлебные крошки" data-en-aria="Breadcrumbs">
+      <ol>
+        <li><a href="index.html" data-en="Home">Главная</a></li>
+        <li><a href="index.html#toc-heading" data-en="Guide">Гайд</a></li>
+        <li aria-current="page" data-en="Error 404">Ошибка 404</li>
+      </ol>
+    </nav>
+    <section class="glass-card message-card">
+      <div class="error-number" aria-hidden="true">404</div>
+      <h1 data-en="Page not found">Страница не найдена</h1>
+      <p class="lead" data-en="The address may have changed, or the link may contain a typo. Go home or find the section you need in the guide.">Возможно, адрес изменился или в ссылке опечатка. Вернись на главную или найди нужный раздел в оглавлении гайда.</p>
+      <div class="actions">
+        <a class="action-link primary" href="index.html" data-en="Back home">Вернуться на главную</a>
+        <a class="action-link secondary" href="index.html#toc-heading" data-en="Open the guide">Открыть гайд</a>
+      </div>
+    </section>
+    <footer class="site-footer">
+      <span>© Cortex</span>
+      <a href="index.html#site-policy" data-en="Terms of use and privacy policy">Политика использования и конфиденциальности</a>
+    </footer>
+  </main>
+</body>
+</html>

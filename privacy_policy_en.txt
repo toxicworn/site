@@ -1,0 +1,219 @@
+# CortexLog Privacy Policy
+
+**Policy version:** 2.2
+**Effective date:** upon publication of version 2.2
+**Operator (controller):** a natural person, K. A. Isaev (toxicworn)
+**Project website:** [toxicworn.github.io/site](https://toxicworn.github.io/site/)
+**Contact for data-processing inquiries:** dev.skyshield@gmail.com
+
+## 1. General Provisions
+
+1.1. This Privacy Policy (the "Policy") governs the collection, logging, storage, use, and disclosure of data in connection with the Cortex mod for Minecraft (the "Mod") and its built-in diagnostic subsystem CortexLog (the "CortexLog" or the "Subsystem"), as well as the rights of the person who installs and uses the Mod (the "User").
+
+1.2. CortexLog is built into the Mod and requires no separate installation. Logging depends on the Mod version and settings (Section 2).
+
+1.3. The purpose of the Subsystem is to record the sequence of the Mod's operations in order to reconstruct the course of events, identify the causes of errors, and enable their subsequent remediation.
+
+1.4. Installing and using the Mod does not constitute consent to the processing of personal data. Consent is given by a separate action under Section 2 and is voluntary.
+
+1.5. This version supersedes previous versions of the Policy.
+
+1.6. The Operator is a natural person, K. A. Isaev, acting in their own name under the alias toxicworn. Further identification details are provided upon request of a data subject or a competent authority. Contact: dev.skyshield@gmail.com.
+
+1.7. Diagnostics and investigation of a report you choose to send are based on separate consent under Articles 6(1)(1) and 9 of Federal Law No. 152-FZ and Articles 6(1)(a) and 7 of Regulation (EU) 2016/679 (GDPR), where applicable. Permission for local logging does not cover sending a report. Statutory duties, including responding to rights requests, are governed by Article 6(1)(2) of that law and Article 6(1)(c) GDPR, as applicable.
+
+## 2. User Consent and Policy Version Verification
+
+2.1. Before diagnostic logging begins, the User is shown this Policy and is asked, separately from it, to consent to data processing. Consent checkboxes are not pre-ticked.
+
+2.2. Consent to technical diagnostics and consent to chat text logging are given separately. Refusing chat logging does not limit use of the Mod.
+
+2.3. On subsequent launches, the Mod verifies the current version of the Policy at [toxicworn.github.io/site](https://toxicworn.github.io/site/).
+
+2.4. If the published version of the Policy differs from the version previously accepted by the User, the User is shown a notice of the change and an opportunity to review the new version. Diagnostic logging does not take place until consent is renewed. The User may decline and continue playing without CortexLog.
+
+2.5. If the website is unavailable (no network connection, timeout, or error response), the version check is deemed not completed. In such case, the game is permitted to launch with a warning that the currency of the Policy could not be verified. Launch is not blocked by reason of the website's unavailability; until a successful check, the version of the Policy previously accepted by the User applies.
+
+2.6. The Mod requests only the policy version number over HTTPS. No logs or reports are sent. GitHub Pages logs the IP address of the request for security.
+
+2.7. Consent may be withdrawn at any time in the Mod settings or by email to the Operator. Withdrawal does not affect the lawfulness of prior processing.
+
+2.8. Transitional provision. Mod versions 0.2.0 and 0.2.1 do not yet have separate consents or toggles: a single checkbox at startup enables all diagnostics, including logging of chat messages you send and Cortex responses, and the game does not continue without it. To stop logging in these versions, remove the Mod; recorded files may be deleted under clause 9.3. The provisions on separate consent and settings apply to versions that implement them.
+
+## 3. Commencement of Diagnostic Logging and Purposes of Processing
+
+3.1. When diagnostics are enabled under Section 2, logging starts when Minecraft launches, before you enter a world or join a server. Logs may include startup events and errors during Mod initialisation.
+
+3.2. Chat text is logged only with the User's explicit consent, which may be withdrawn at any time in the Mod settings. Chat text is not logged by default. Technical diagnostics may also be disabled in the settings (subject to clause 2.8).
+
+3.3. Data is processed for the following purposes: identifying the stage at which an error occurred; determining the operations that preceded it; identifying the service addressed by the Mod; measuring response times; and reproducing and remedying defects.
+
+3.4. The export command does not initiate logging. It compiles a report from diagnostic files already created.
+
+## 4. Categories of Data Logged
+
+4.1. The log includes the following categories of data:
+
+| Category | Information recorded |
+|---|---|
+| **Minecraft startup and operation** | Startup stages, opening of interface screens, entry into and exit from a world. |
+| **Mod operations** | Sequence of operations performed, their results, and error details. |
+| **Chat and Cortex responses** | Only with separate consent (except the versions in clause 2.8): messages sent by the User, including private ones, and Cortex responses. |
+| **Interaction with the AI provider** | Name of the selected provider, model, number of requests, and provider response time. |
+| **Remaining budget** | The value of the local budget counter configured by the User in the Mod's settings, expressed as a percentage. This indicator does not reflect the actual balance, quota, or limit held with the AI provider. |
+| **Mod network requests** | Only the domains and request paths contacted by the Mod. |
+| **File operations** | Only the names and paths of files read or written by the Mod. The contents of files not created by the Mod are not included in the log. |
+
+4.2. API keys, passwords, and access tokens are not written to the CortexLog log.
+
+4.3. The User is hereby notified that diagnostic data may contain personal or otherwise confidential information, notwithstanding the exclusions established by clause 4.2. In particular, a file path may reveal the operating system account name, a request address may reveal the address of a private server, and chat text may reveal information disclosed by the User themselves, including in private correspondence.
+
+## 5. What Is Not Logged and Absence of Tracking
+
+5.1. The Subsystem does not log: API keys, passwords, access tokens, or other authentication data; payment details; the actual balance or quota held with the AI provider; or the contents of files not created by the Mod.
+
+5.2. Neither the Mod nor the Subsystem uses cookies, trackers, visit counters, advertising identifiers, analytics systems, or telemetry. User profiling, behavioural assessment, and disclosure of data to advertising or analytics services are not carried out.
+
+5.3. No automatic transmission of logs or reports takes place — neither to the Operator nor to third parties. The Mod contains no functionality for network transmission of diagnostic data. The sole means of transmitting a report is its dispatch by the User themselves to the Operator's email address: **dev.skyshield@gmail.com**.
+
+5.4. The only network request initiated by the Mod itself, apart from user-invoked features, is the Policy version check described in Section 2. Requests to the AI provider are governed by Section 8.
+
+## 6. Contents of the Report Generated by `/cortexlog export`
+
+6.1. The `/cortexlog export` command generates a diagnostic report comprising:
+- CortexLog logs;
+- the Minecraft log file `latest.log`, where available;
+- the most recent available Minecraft crash report.
+
+6.2. The report is saved exclusively to the User's local disk in the `CortexLogs/reports/` directory, located within the `CortexLogs` subdirectory of the Minecraft working directory. The export command does not transmit the generated report over the network.
+
+6.3. `latest.log` and the crash report are created by Minecraft, not by CortexLog. Accordingly, the exported report may contain information beyond the Subsystem's own log, including data on third-party mods, game and system versions, player names, server addresses, chat messages, and local file paths. The exclusions established by clauses 4.2 and 5.1 apply to the CortexLog log and are not guaranteed with respect to third-party files included in the report. The most recent available crash report may relate to a previous game session or to an issue unrelated to the Mod.
+
+6.4. Before sending the report by email or by any other means, the User shall open the report and review the contents of all files included in it. Where a single excerpt is sufficient for diagnostic purposes, only that excerpt should be transmitted.
+
+6.5. Reports containing passwords, API keys, access tokens, private addresses, or correspondence that the User does not intend to disclose shall not be published or transmitted. The User bears responsibility for the composition of the information they transmit.
+
+6.6. The User determines the composition of the information sent to the Operator independently and at their own discretion. The Operator does not pre-screen, filter, edit, or moderate the contents of a report and has no technical means of influencing its composition prior to dispatch.
+
+6.7. Before sending a report, remove other people’s information, including player names and private messages. Send only an anonymised excerpt if that is sufficient. The sender’s consent does not provide a legal basis for processing other people’s data.
+
+## 7. Data Storage and Third-Party Access
+
+7.1. **Log storage.** CortexLog logs are stored in the `CortexLogs` directory located in the Minecraft working directory (the game directory specified in the launcher settings). Processing takes place locally on the User's device.
+
+7.2. **Report storage.** Exported reports are stored in the `CortexLogs/reports/` directory.
+
+7.3. **Automatic transmission.** CortexLog does not automatically transmit diagnostic logs or exported reports. The `/cortexlog export` command creates a file on the local disk and does not send it to the Operator or to any other party.
+
+7.4. If you voluntarily send a report to dev.skyshield@gmail.com, the controller receives your email address, message and attachments to investigate the problem and reply. The sender’s and recipient’s email services, including Gmail, process the message and attachments. Sending a report is optional.
+
+7.5. Where the User posts a report in a public repository, on a forum, or in an open channel, its contents become accessible to an unrestricted circle of persons. Deletion of a local file does not result in the deletion of copies previously sent by email or published.
+
+7.6. The Operator has no remote access to the User's local logs or reports.
+
+7.7. The controller may use data received only with a lawful basis. Unnecessary personal data in a report should be deleted or anonymised.
+
+7.8. Email providers may process messages abroad. The controller is subject to applicable localisation and international transfer requirements under Articles 18(5) and 12 of Federal Law No. 152-FZ and Chapter V GDPR. You may ask about countries, recipients and safeguards before sending a report.
+
+## 8. Distinction Between Diagnostic Logging and Requests to AI Providers
+
+8.1. CortexLog diagnostic logging and the Mod's requests to an AI provider are separate processes.
+
+8.2. When AI features are used, the Mod sends the provider chosen by the User the message text and, where the feature requires it, conversation history and game context. The provider is a third party, and its privacy policy governs further processing. By using AI features, the User accepts that provider's terms. Context includes companion health, mode, bag, armour, both hands, weapon durability, food, cobweb and pearl counts, owner health and distance, targeted block coordinates and path availability, up to 10 common blocks in a 21×11×21 volume, Create and Aeronautics availability and block counts, types and distances of up to 10 living entities, biome, time, weather, saved place names, current task, queue size and remaining building work.
+
+8.3. The provider may be located outside Russia and the EU, so the transfer may be international, with a level of protection different from that in the User's country. Requests go directly from the User's device using the User's own key; the Operator does not receive them. Do not include information you do not wish to share. To stop such transfers, do not use AI features. This clause does not limit the User's statutory rights.
+
+## 9. Logging Controls and Data Deletion
+
+9.1. **Logging settings.** Chat logging is switched on and off separately in the Mod settings. For the versions in clause 2.8, that clause applies.
+
+9.2. **Retention of local files.** Local logs and reports exist only on the User's device; the Operator has no access to them. They remain until the User deletes them; deleting them once the error is resolved is recommended. Logs rotate at 4 MiB. All parts are kept by default. If the user sets a file count limit, rotation deletes older log parts automatically. Reports are exempt.
+
+9.3. **Deletion of local files.** To delete the data, the User shall close Minecraft and delete the `CortexLogs` directory in its entirety or individual files contained within it, including the `CortexLogs/reports/` directory. Deletion of files while the game is running does not terminate logging: files are created anew during the current session.
+
+9.4. **Reports sent to the Operator** are retained for as long as needed to fix the technical fault, but no longer than 6 months from receipt, after which they are deleted. They are deleted earlier upon withdrawal of consent or a deletion request. Requests go to dev.skyshield@gmail.com.
+
+## 10. Security
+
+10.1. The principal protective measures are local storage of data, the absence of automatic transmission, the exclusion of authentication data from logs, and the use of HTTPS for the Policy version check.
+
+10.2. Local logs and reports are stored unencrypted. Their protection is afforded by the operating system and the access controls of the User's account. The User is independently responsible for restricting access to the device and to the game directory.
+
+10.3. Email providers are responsible for securing their systems. The controller must protect the data within their responsibility, including by restricting access to reports received.
+
+10.4. Upon identification of circumstances liable to affect the composition or security of the data processed, the Operator shall publish a notice on the project website and, where necessary, update this Policy in accordance with Section 2.
+
+10.5. The Operator does not warrant uninterrupted operation of the Mod or the Subsystem, the absence of errors, compatibility with third-party mods, launchers, or servers, or the preservation of data on the User's device.
+
+10.6. Third-party services have their own processing rules. The controller remains responsible for statutory duties, including those that apply when using processors.
+
+10.7. The User is independently responsible for backing up game data, protecting the device, and restricting access to their account and to the game directory.
+
+## 11. User Rights
+
+11.1. The User has the right to access their data by directly viewing the files in the `CortexLogs` directory, as such data is stored locally and in readable form.
+
+11.2. The User has the right to delete the data in accordance with clause 9.3. Performance of such deletion by the Operator is neither required nor technically possible.
+
+11.3. The User may withdraw consent at any time, including consent to chat logging alone (clauses 2.7 and 2.8).
+
+11.4. The User may obtain information on the processing and a copy of their data, request rectification, erasure, restriction or cessation of processing, data portability, and object to processing where the law provides. Requests go to dev.skyshield@gmail.com.
+
+11.5. The User may lodge a complaint with Roskomnadzor (Russia) or with a data protection supervisory authority in the EU Member State of residence, work or alleged infringement, and may seek a judicial remedy.
+
+11.6. Under Articles 14 and 20 of Federal Law No. 152-FZ, information about processing and access to data are provided upon application or within 10 working days of receiving a request. An extension of up to 5 working days requires a notice explaining the reasons.
+
+11.7. Under Article 12 GDPR, the controller must respond without undue delay and within one month of receiving a rights request. If the complexity or number of requests warrants an extension of up to two further months, the controller must give reasons within the first month. Both deadlines must be met if both regimes apply. Specific statutory time limits for correction, blocking and erasure also apply.
+
+11.8. The recommended channel is the email address in this Policy. A request received otherwise is not rejected for that reason alone.
+
+11.9. The Operator may ask for information needed to confirm identity and locate the data. A request is refused only on grounds provided by law, with reasons.
+
+11.10. The controller must use a channel that protects the reply against unauthorised access, taking into account the original request and legal requirements. If a request is declined, the controller explains the reasons and how to challenge the decision.
+
+11.11. Review of a request does not entail any obligation on the Operator to remedy a technical defect, release an update, or provide individual technical support.
+
+## 12. Minors' Data
+
+12.1. When an online service is offered directly to a child and processing relies on consent, Article 8 GDPR sets the age of independent consent at 16. EU Member States may lower it to no less than 13. Below the applicable age, the holder of parental responsibility must give or authorise consent. Russian rules on legal capacity and representation apply in Russia.
+
+12.2. The Operator does not knowingly collect data of minors and does not verify the User's age.
+
+12.3. Check the settings and Mod version before enabling logging. When chat logging is enabled, logs may contain private messages sent by the user and replies from Cortex. See clause 2.8 for older versions.
+
+12.4. A parent or legal guardian has the right to delete local files in accordance with clause 9.3, and to submit a request for deletion of reports previously transmitted to the Operator at: **dev.skyshield@gmail.com**.
+
+## 13. Final Provisions
+
+13.1. The current version of the Policy is published at [the project website](https://toxicworn.github.io/site/).
+
+13.2. The Operator reserves the right to amend this Policy. Amendments shall be made whenever the categories of data logged, the manner of their transmission, or the method of enabling logging are changed. A revised version takes effect upon publication; the procedure for notification and renewed consent is set out in Section 2.
+
+13.3. Inquiries concerning the processing of CortexLog data and the contents of diagnostic reports, as well as the reports themselves for the purpose of investigating errors, shall be sent by email to: **dev.skyshield@gmail.com**.
+
+13.4. Section 14 is not consent to the processing of personal data and does not limit the User's statutory rights.
+
+## 14. Limitation of Liability
+
+14.1. The Mod and the Subsystem are provided on an "as is" and "as available" basis, without any express or implied warranties, including warranties of fitness for the User's particular purposes, accuracy of diagnostic data, completeness of logs, or absence of errors.
+
+14.2. Installation and use of the Mod are undertaken by the User voluntarily and at their own risk. The User independently assesses the suitability of the Mod for their game configuration and the consequences of its use.
+14.3. To the maximum extent permitted by applicable law, the Operator shall not be liable for any direct or indirect losses, loss of profit, loss or corruption of data, worlds or saves, game crashes, suspension of accounts or server access, or any other adverse consequences arising in connection with the use of, or inability to use, the Mod.
+14.4. The user chooses what to share and where to publish it. The controller remains responsible for protecting the data received.
+14.5. The Operator is not the author, initiator, or distributor of the User's messages. Recording a message in the log does not signify its endorsement, verification, public placement, or transmission by the Operator.
+14.6. If information provided is inaccurate, the user may request correction under Section 11.
+14.7. In a dispute about disclosure or use of data, applicable law determines each party’s liability. The user retains the right to seek compensation.
+14.8. Nothing in this section excludes or limits the controller’s statutory liability for personal data processing, including when third-party services are used.
+14.9. The Operator bears no liability for unavailability of the project website, for the inability to verify the currency of the Policy, or for the consequences of applying the version previously accepted by the User (clause 2.5).
+14.10. The Operator bears no liability for loss, corruption, or deletion of local logs and reports, including their deletion by the User, by third-party software, or by third parties who have gained access to the device.
+14.11. The provisions of this Section do not apply to the extent that exclusion or limitation of liability is not permitted by applicable law, in particular in cases of the Operator's wilful misconduct or gross negligence, and with respect to mandatory rules on consumer protection and data subjects' rights. In such cases, the Operator's liability is limited to the limits expressly established by law.
+14.12. Where limitation of the amount of liability is permitted by applicable law, the Operator's aggregate liability is limited to the amount actually paid by the User for use of the Mod; where the Mod is distributed free of charge, to the minimum limit permitted by applicable law.
+14.13. If any provision of this Section is held invalid or unenforceable, the remaining provisions of this Section and of the Policy as a whole shall remain in force; the invalid provision shall be applied to the extent most closely approximating what is permissible under law.
+In Short
+Logging. CortexLog is built into Cortex and works only after consent. Chat is logged only with separate consent, which you can withdraw. Important: versions 0.2.0 and 0.2.1 have no separate toggle yet, so chat is logged once you accept the Policy (clause 2.8).
+What goes into the log: game startup and Mod operations, AI provider requests, domains and request paths, file paths, your local budget counter; chat on the terms above.
+What does not: API keys, passwords, tokens, or the contents of other people's files. No cookies, trackers, or analytics.
+Logs and reports stay on your device unless you send them. The /cortexlog export command only creates a local file. Policy version checks and requests to your chosen AI provider use the network separately from diagnostics.
+How to delete: close the game and delete the   CortexLogs   folder. An email you have already sent will not be deleted this way — write to dev.skyshield@gmail.com and ask for the report to be removed.
+Open the report before sending it. It includes Minecraft's own   latest.log  , which may contain more than you expect: server addresses, names, file paths.
+We keep submitted reports for up to 6 months. The usual response deadline for access requests is 10 working days under Russian law and one month under the GDPR. See clauses 11.6 and 11.7 for extensions.
